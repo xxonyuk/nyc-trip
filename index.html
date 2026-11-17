@@ -11,7 +11,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <style>
 /* Layout: app shell. Phone = map on top (sticky) + scrolling day list. Desktop = list left, full-height map right. Each day = one MTA line color. */
 :root{
@@ -84,14 +83,13 @@ h1{margin:0;font-size:26px;line-height:1.2;font-weight:700}
 .leg a{color:var(--accent);text-decoration:none;font-weight:500}
 footer{font-size:11.5px;color:var(--muted);padding:8px max(16px,env(safe-area-inset-right,0px)) 24px max(16px,env(safe-area-inset-left,0px));display:grid;gap:3px}
 /* map markers */
-.mk{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-family:var(--f-num);font-weight:800;font-size:12px;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.mk{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-family:var(--f-num);font-weight:800;font-size:12px;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.35);transform:translateY(50%);cursor:pointer}
 .mk.h{border-radius:8px;background:#13203A;color:#fff}
-.mk.on{transform:scale(1.25)}
+.me{width:18px;height:18px;border-radius:50%;background:#1A73E8;border:3px solid #fff;box-shadow:0 0 0 6px rgba(26,115,232,.25);transform:translateY(50%)}
+.gm-style .gm-style-iw{font-family:var(--f-ui);font-size:13px;color:#13203A}
+.gm-style .gm-style-iw a{color:#0039A6}
 .locbtn{position:absolute;right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 22px);z-index:500}
 @media (max-width:820px){.locbtn{bottom:12px}}
-.leaflet-popup-content{font-family:var(--f-ui);font-size:13px;margin:10px 12px}
-.leaflet-container{font-family:var(--f-ui)}
-.tiles-dark{filter:invert(1) hue-rotate(180deg) brightness(.95) contrast(.9)}
 @media (prefers-reduced-motion:reduce){.stop{transition:none}}
 </style>
 </head>
@@ -109,13 +107,15 @@ footer{font-size:11.5px;color:var(--muted);padding:8px max(16px,env(safe-area-in
     <nav class="tabs" id="tabs" role="tablist" aria-label="여행 날짜"></nav>
     <section class="panel" id="panel" role="tabpanel"></section>
     <footer>
-      <div>지도 © OpenStreetMap contributors · 도보·택시 경로 OSRM (FOSSGIS)</div>
+      <div>지도 © Google · 도보·택시 경로 OSRM (FOSSGIS)</div>
       <div>사진 Wikipedia / Wikimedia Commons · 지하철·페리 구간은 직선으로 표시해요</div>
       <div>정확한 대중교통 경로는 각 구간의 '길찾기'로 구글맵에서 확인하세요</div>
     </footer>
   </div>
 </div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+(g=>{var h,a,k,p="The Google Maps JavaScript API",c="google",l="importLibrary",q="__ib__",m=document,b=window;b=b[c]||(b[c]={});var d=b.maps||(b.maps={}),r=new Set,e=new URLSearchParams,u=()=>h||(h=new Promise(async(f,n)=>{await (a=m.createElement("script"));e.set("libraries",[...r]+"");for(k in g)e.set(k.replace(/[A-Z]/g,t=>"_"+t[0].toLowerCase()),g[k]);e.set("callback",c+".maps."+q);a.src=`https://maps.${c}apis.com/maps/api/js?`+e;d[q]=f;a.onerror=()=>h=n(Error(p+" could not load."));a.nonce=m.querySelector("script[nonce]")?.nonce||"";m.head.append(a)}));d[l]?console.warn(p+" only loads once. Ignoring:",g):d[l]=(f,...n)=>r.add(f)&&u().then(()=>d[l](f,...n))})({key:"AIzaSyD49c-d2ybr-dX6IwAcwe5HyTQlpiuEQaA",v:"weekly",language:"ko",region:"US"});
+</script>
 <script>
 const HOTEL={n:'숙소 JGSTAY',k:'hotel',q:'JGSTAY Times Square 765 8th Ave New York',ll:[40.7600,-73.9877],hotel:true};
 const P=(o)=>o;
@@ -253,11 +253,25 @@ function dayRouteURL(stops){const pts=[];stops.forEach(s=>{if(s.nomap||s.noroute
 
 // ---------- map ----------
 const dark=matchMedia('(prefers-color-scheme: dark)').matches;
-const map=L.map('map',{zoomControl:false,attributionControl:true}).setView([40.75,-73.98],13);
-L.control.zoom({position:'topright'}).addTo(map);
-L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
-  maxZoom:19,className:dark?'tiles-dark':'',attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
-let layer=L.layerGroup().addTo(map), markers={}, current=0, locMarker=null;
+const LL=a=>({lat:a[0],lng:a[1]});
+let map, AME, info, overlays=[], markers={}, current=0, locMarker=null;
+const mapReady=(async()=>{
+  const {Map,InfoWindow}=await google.maps.importLibrary('maps');
+  ({AdvancedMarkerElement:AME}=await google.maps.importLibrary('marker'));
+  map=new Map(document.getElementById('map'),{center:LL([40.75,-73.98]),zoom:13,mapId:'DEMO_MAP_ID',
+    colorScheme:dark?'DARK':'LIGHT',disableDefaultUI:true,zoomControl:true,clickableIcons:false,gestureHandling:'greedy'});
+  info=new InfoWindow();
+})();
+function lineOpts(c,m,path){
+  const base={path:path.map(LL),strokeColor:c,strokeOpacity:.9,strokeWeight:4,map};
+  if(m==='walk') return {...base,strokeOpacity:0,icons:[{icon:{path:google.maps.SymbolPath.CIRCLE,scale:2.2,fillColor:c,fillOpacity:1,strokeOpacity:0},offset:'0',repeat:'10px'}]};
+  if(m==='ferry'||m==='subway') return {...base,strokeOpacity:0,icons:[{icon:{path:'M 0,-1 0,1',strokeColor:c,strokeOpacity:.9,strokeWeight:4,scale:3},offset:'0',repeat:'16px'}]};
+  return base;
+}
+function openInfo(s,mk){
+  info.setContent(`<b>${esc(s.t)} ${esc(s.n)}</b>${s.memo?'<br>'+esc(s.memo):''}<br><a href="${placeURL(s.q)}" target="_blank" rel="noopener">구글맵에서 보기</a>`);
+  info.open({map,anchor:mk});
+}
 
 // real street routes for walk/taxi legs (OSRM, cached 30 days)
 async function legPath(a,b,m){
@@ -279,33 +293,34 @@ async function wikiThumb(t){
     const u=j.thumbnail&&j.thumbnail.source||null;store.set(key,{t:Date.now(),u});return u;}catch(e){return null}
 }
 
-function drawMap(day,idx){
-  layer.clearLayers(); markers={};
+async function drawMap(day,idx){
+  await mapReady; if(current!==idx) return;
+  overlays.forEach(o=>{if(o.setMap)o.setMap(null);else o.map=null;}); overlays=[]; markers={}; info.close();
   const pts=[]; let hotelDone=false;
   // legs
   day.s.forEach((s,i)=>{
     if(i===0) return; const a=day.s[i-1]; if(a.nomap||s.nomap) return;
     if(a.ll[0]===s.ll[0]&&a.ll[1]===s.ll[1]) return;
     const m=s.how&&s.how.m;
-    const style={color:day.c,weight:4,opacity:.9,dashArray:m==='walk'?'2 8':m==='ferry'||m==='subway'?'10 8':null,lineCap:'round'};
-    const line=L.polyline([a.ll,s.ll],style).addTo(layer);
-    legPath(a,s,m).then(p=>{ if(p&&current===idx) line.setLatLngs(p); });
+    const line=new google.maps.Polyline(lineOpts(day.c,m,[a.ll,s.ll])); overlays.push(line);
+    legPath(a,s,m).then(p=>{ if(p&&current===idx) line.setPath(p.map(LL)); });
   });
   day.s.forEach((s,i)=>{
     if(s.nomap) return; pts.push(s.ll);
     if(s.hotel){ if(hotelDone){markers[i]=markers.hotel;return;} hotelDone=true; }
-    const html=s.hotel?'<div class="mk h">H</div>':`<div class="mk" style="background:${day.c};color:${day.t}">${s._n}</div>`;
-    const mk=L.marker(s.ll,{icon:L.divIcon({html,className:'',iconSize:[28,28],iconAnchor:[14,14]}),title:s.n,keyboard:true}).addTo(layer);
-    mk.bindPopup(`<b>${esc(s.t)} ${esc(s.n)}</b>${s.memo?'<br>'+esc(s.memo):''}<br><a href="${placeURL(s.q)}" target="_blank" rel="noopener">구글맵에서 보기</a>`);
-    mk.on('click',()=>focusStop(i,false));
-    markers[i]=mk; if(s.hotel) markers.hotel=mk;
+    const el=document.createElement('div'); el.className='mk'+(s.hotel?' h':''); el.textContent=s._n;
+    if(!s.hotel){el.style.background=day.c;el.style.color=day.t;}
+    const mk=new AME({map,position:LL(s.ll),content:el,title:s.n,zIndex:s.hotel?1:10});
+    mk.addListener('click',()=>{openInfo(s,mk);focusStop(i,false);});
+    overlays.push(mk); markers[i]=mk; if(s.hotel) markers.hotel=mk;
   });
-  if(pts.length) map.fitBounds(L.latLngBounds(pts).pad(0.15),{maxZoom:15,animate:false});
+  if(pts.length){const b=new google.maps.LatLngBounds(); pts.forEach(p=>b.extend(LL(p))); map.fitBounds(b,40);
+    google.maps.event.addListenerOnce(map,'idle',()=>{if(map.getZoom()>15)map.setZoom(15);});}
 }
 function focusStop(i,fromList){
   document.querySelectorAll('.stop.on').forEach(e=>e.classList.remove('on'));
   const el=document.getElementById('stop-'+i); if(el){el.classList.add('on'); if(!fromList) el.scrollIntoView({behavior:'smooth',block:'nearest'});}
-  const s=DAYS[current].s[i]; if(fromList&&!s.nomap&&markers[i]){map.flyTo(s.ll,Math.max(map.getZoom(),15),{duration:.6}); markers[i].openPopup();}
+  const s=DAYS[current].s[i]; if(fromList&&map&&!s.nomap&&markers[i]){map.panTo(LL(s.ll)); if(map.getZoom()<15)map.setZoom(15); openInfo(s,markers[i]);}
 }
 
 // ---------- list ----------
@@ -356,9 +371,9 @@ window.addEventListener('hashchange',fromHash); fromHash();
 // ---------- my location ----------
 document.getElementById('loc').onclick=()=>{
   if(!navigator.geolocation){return;}
-  navigator.geolocation.getCurrentPosition(p=>{const ll=[p.coords.latitude,p.coords.longitude];
-    if(locMarker) locMarker.setLatLng(ll); else locMarker=L.circleMarker(ll,{radius:8,color:'#fff',weight:3,fillColor:'#1A73E8',fillOpacity:1}).addTo(map);
-    map.flyTo(ll,16,{duration:.6});},()=>{},{enableHighAccuracy:true,timeout:10000});
+  navigator.geolocation.getCurrentPosition(async p=>{await mapReady; const ll={lat:p.coords.latitude,lng:p.coords.longitude};
+    if(locMarker) locMarker.position=ll; else {const el=document.createElement('div');el.className='me';locMarker=new AME({map,position:ll,content:el,zIndex:100});}
+    map.panTo(ll); map.setZoom(16);},()=>{},{enableHighAccuracy:true,timeout:10000});
 };
 </script>
 </body>
