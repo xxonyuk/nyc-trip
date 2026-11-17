@@ -311,7 +311,7 @@ async function drawMap(day,idx){
     const el=document.createElement('div'); el.className='mk'+(s.hotel?' h':''); el.textContent=s._n;
     if(!s.hotel){el.style.background=day.c;el.style.color=day.t;}
     const mk=new AME({map,position:LL(s.ll),content:el,title:s.n,zIndex:s.hotel?1:10});
-    mk.addListener('click',()=>{openInfo(s,mk);focusStop(i,false);});
+    mk.addEventListener('gmp-click',()=>{openInfo(s,mk);focusStop(i,false);});
     overlays.push(mk); markers[i]=mk; if(s.hotel) markers.hotel=mk;
   });
   if(pts.length){const b=new google.maps.LatLngBounds(); pts.forEach(p=>b.extend(LL(p))); map.fitBounds(b,40);
