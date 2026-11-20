@@ -133,8 +133,8 @@ const DAYS=[
    P({t:'19:30',n:'타임스퀘어 야경',k:'star',q:'Times Square New York',w:'Times_Square',ll:[40.7580,-73.9855],how:{m:'walk',x:'도보 5분'}}),
    P({...HOTEL,t:'20:30',memo:'귀가',how:{m:'walk',x:'도보 5분'}})
  ]},
- {d:'12/26',w:'토',c:'#0039A6',t:'#fff',title:'자유의여신상 · 다운타운 · 피터루거',
-  tip:'피터루거는 신용카드를 받지 않아요. 현금을 챙기세요.',
+ {d:'12/26',w:'토',c:'#0039A6',t:'#fff',title:'자유의여신상 · 다운타운 · 헬기 투어',
+  tip:'페리 첫 배를 타려면 보안검색 때문에 일찍 도착해야 해요. 헬기가 날씨로 취소되면 1/2 오후에 재도전.',
   s:[
    P({...HOTEL,t:'08:30',memo:'50 St역에서 E선 탑승'}),
    P({t:'09:00',n:'배터리파크 페리 선착장',k:'ferry',q:'Statue City Cruises Battery Park',w:'The_Battery_(Manhattan)',ll:[40.7033,-74.0170],must:true,memo:'첫 배 탑승. 보안검색이 있으니 15분 일찍',how:{m:'subway',x:'E선 → World Trade Center역, 도보 10분 · 약 30분'}}),
@@ -143,8 +143,8 @@ const DAYS=[
    P({t:'13:30',n:'월스트리트 황소상',k:'pin',q:'Charging Bull New York',w:'Charging_Bull',ll:[40.7056,-74.0134],memo:'근처에서 점심',how:{m:'ferry',x:'페리로 배터리파크 복귀 후 도보 5분'}}),
    P({t:'14:15',n:'9/11 메모리얼 · 오큘러스',k:'pin',q:'9/11 Memorial & Museum',w:'National_September_11_Memorial_%26_Museum',ll:[40.7115,-74.0134],how:{m:'walk',x:'도보 8분'}}),
    P({t:'15:45',n:'노을 헬기 투어',k:'heli',q:'Downtown Manhattan Heliport',w:'Downtown_Manhattan_Heliport',ll:[40.7013,-74.0090],must:true,memo:'다운타운 헬리포트 (Pier 6). 날씨로 취소되면 1/2 오후에 재도전',how:{m:'walk',x:'도보 15분'}}),
-   P({t:'18:00',n:'피터루거 스테이크하우스',k:'food',q:'Peter Luger Steak House Brooklyn',w:'Peter_Luger_Steak_House',ll:[40.7099,-73.9623],must:true,memo:'혼자면 싱글 스테이크 + 사이드 1개. 현금 결제',how:{m:'taxi',x:'택시·우버 약 20분'}}),
-   P({...HOTEL,t:'21:00',memo:'귀가',how:{m:'taxi',x:'택시·우버 약 30분'}})
+   P({t:'17:30',n:'차이나타운 · 리틀이탈리아 저녁',k:'food',q:'Mulberry Street Little Italy New York',w:'Little_Italy,_Manhattan',ll:[40.7193,-73.9973],memo:'딤섬이나 파스타. 헬기 후 가볍게',how:{m:'taxi',x:'택시 약 10분'}}),
+   P({...HOTEL,t:'19:30',memo:'귀가 · 일찍 휴식',how:{m:'subway',x:'Canal St역 N·Q·R·W선 → Times Sq · 약 20분'}})
  ]},
  {d:'12/27',w:'일',c:'#FF6319',t:'#fff',title:'센트럴파크 · 메트 · 닉스 경기',
   tip:'닉스 vs 네츠 경기 일정은 팬 사이트 기준이에요. 예매할 때 날짜와 시간을 다시 확인하세요.',
@@ -166,8 +166,8 @@ const DAYS=[
    P({t:'17:30',n:'다이커하이츠 크리스마스 조명',k:'tree',q:'Dyker Heights Christmas Lights 84th Street Brooklyn',w:'Dyker_Heights,_Brooklyn',ll:[40.6205,-74.0130],must:true,memo:'투어 버스 이용 시 브라이언트파크 근처에서 출발',how:{m:'subway',x:'R선 → 86 St역 · 약 1시간'}}),
    P({...HOTEL,t:'20:30',memo:'귀가',how:{m:'subway',x:'R선 약 1시간'}})
  ]},
- {d:'12/29',w:'화',c:'#00933C',t:'#fff',title:'베슬 · 하이라인 · 엣지 · 엠파이어',
-  tip:'베슬+엣지 묶음표를 사면 10% 할인돼요.',
+ {d:'12/29',w:'화',c:'#00933C',t:'#fff',title:'베슬 · 하이라인 · 엣지 · 피터루거 · 엠파이어',
+  tip:'피터루거 저녁 예약 완료. 예약 시간 다시 확인하고, 결제 수단도 미리 확인하세요(현금 챙기면 안전). 베슬+엣지 묶음표는 10% 할인.',
   s:[
    P({...HOTEL,t:'10:30'}),
    P({t:'11:00',n:'베슬',k:'view',q:'Vessel Hudson Yards',w:'Vessel_(structure)',ll:[40.7538,-74.0022],must:true,memo:'개관 직후라 계단 사진이 한산해요',how:{m:'subway',x:'7선 → 34 St-Hudson Yards역 · 약 15분'}}),
@@ -175,9 +175,9 @@ const DAYS=[
    P({t:'12:45',n:'첼시마켓',k:'food',q:'Chelsea Market',w:'Chelsea_Market',ll:[40.7424,-74.0061],memo:'Los Tacos No.1 추천',how:{m:'walk',x:'하이라인 따라 도보 20분'}}),
    P({t:'13:45',n:'리틀아일랜드',k:'park',q:'Little Island New York',w:'Little_Island_at_Pier_55',ll:[40.7420,-74.0103],memo:'허드슨강 위 공원 · 무료',how:{m:'walk',x:'도보 5분'}}),
    P({t:'15:30',n:'엣지 전망대 노을',k:'view',q:'Edge NYC Hudson Yards',w:'30_Hudson_Yards',ll:[40.7537,-74.0011],must:true,memo:'해 지기 60~90분 전 입장',how:{m:'walk',x:'도보 20분 또는 택시'}}),
-   P({t:'18:00',n:'한인타운 저녁',k:'food',q:'Koreatown 32nd Street New York',w:'Koreatown,_Manhattan',ll:[40.7478,-73.9864],how:{m:'subway',x:'지하철·택시 약 15분'}}),
-   P({t:'19:30',n:'엠파이어스테이트빌딩 야경',k:'view',q:'Empire State Building',w:'Empire_State_Building',ll:[40.7484,-73.9857],must:true,memo:'노을 혼잡이 지난 뒤라 한산해요',how:{m:'walk',x:'도보 2분'}}),
-   P({...HOTEL,t:'21:00',memo:'귀가',how:{m:'walk',x:'도보 20분'}})
+   P({t:'18:00',n:'피터루거 스테이크하우스 (예약)',k:'food',q:'Peter Luger Steak House Brooklyn',w:'Peter_Luger_Steak_House',ll:[40.7099,-73.9623],must:true,memo:'✅ 예약 완료. 혼자면 싱글 스테이크 + 사이드 1개. 엣지에서 17:15쯤 출발',how:{m:'taxi',x:'택시·우버 약 35분 (퇴근시간)'}}),
+   P({t:'20:30',n:'엠파이어스테이트빌딩 야경',k:'view',q:'Empire State Building',w:'Empire_State_Building',ll:[40.7484,-73.9857],must:true,memo:'늦은 시간이라 한산해요. 새벽 2시까지 운영',how:{m:'taxi',x:'택시·우버 약 25분'}}),
+   P({...HOTEL,t:'21:45',memo:'귀가',how:{m:'walk',x:'도보 20분'}})
  ]},
  {d:'12/30',w:'수',c:'#B933AD',t:'#fff',title:'MoMA · 미드타운 · 서밋 · 오얏뜨',
   tip:'메트는 수요일 휴관이에요. 내일 볼드롭이 있으니 일찍 주무세요.',
