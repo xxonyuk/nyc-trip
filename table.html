@@ -106,7 +106,7 @@ tr[hidden]{display:none}
     <tbody id="body"></tbody>
   </table>
 </div>
-<script src="trip-data.js"></script>
+<script>document.write('<script src="trip-data.js?v='+Date.now()+'"><\/script>')</script>
 <script>
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const placeURL=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
