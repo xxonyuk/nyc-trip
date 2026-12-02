@@ -62,17 +62,18 @@ const DAYS=[
    P({t:'20:30',n:'엠파이어스테이트빌딩 야경',k:'view',q:'Empire State Building',w:'Empire_State_Building',ll:[40.7484,-73.9857],must:true,memo:'늦은 시간이라 한산해요. 새벽 2시까지 운영',how:{m:'taxi',x:'택시·우버 약 25분'}}),
    P({...HOTEL,t:'21:45',memo:'귀가',how:{m:'walk',x:'도보 20분'}})
  ]},
- {d:'12/30',w:'수',c:'#B933AD',t:'#fff',title:'MoMA · 미드타운 · 서밋 · 오얏뜨',
-  tip:'메트는 수요일 휴관이에요. 내일 볼드롭이 있으니 일찍 주무세요.',
+ {d:'12/30',w:'수',c:'#B933AD',t:'#fff',title:'서밋 · 그랜드센트럴 · MoMA · 오얏뜨',
+  tip:'서밋은 시간 지정 티켓이라 오전 회차로 예매하세요. 메트는 수요일 휴관이에요. 내일 볼드롭이 있으니 일찍 주무세요.',
   s:[
-   P({...HOTEL,t:'10:15'}),
-   P({t:'10:30',n:'MoMA',k:'museum',q:'Museum of Modern Art New York',w:'Museum_of_Modern_Art',ll:[40.7614,-73.9776],must:true,memo:'개관 직후 입장',how:{m:'walk',x:'도보 10분'}}),
-   P({t:'13:00',n:'할랄가이즈',k:'food',q:'The Halal Guys 53rd and 6th',w:'The_Halal_Guys',ll:[40.7618,-73.9790],memo:'치킨 오버 라이스',how:{m:'walk',x:'도보 3분'}}),
-   P({t:'14:00',n:'뉴욕공공도서관',k:'museum',q:'New York Public Library Stephen A. Schwarzman Building',w:'Stephen_A._Schwarzman_Building',ll:[40.7532,-73.9822],how:{m:'walk',x:'5번가 따라 도보 12분'}}),
-   P({t:'14:45',n:'그랜드센트럴 터미널',k:'pin',q:'Grand Central Terminal',w:'Grand_Central_Terminal',ll:[40.7527,-73.9772],how:{m:'walk',x:'도보 6분'}}),
-   P({t:'15:45',n:'서밋 원 밴더빌트 노을',k:'view',q:'SUMMIT One Vanderbilt',w:'One_Vanderbilt',ll:[40.7531,-73.9787],must:true,memo:'바닥이 거울이라 치마는 피하세요',how:{m:'walk',x:'그랜드센트럴과 연결'}}),
-   P({t:'18:00',n:'오얏뜨 (Oyatte)',k:'food',q:'Oyatte 125 E 39th St New York',ll:[40.7496,-73.9776],must:true,memo:'이하성 셰프 테이스팅 코스',how:{m:'walk',x:'도보 5분'}}),
-   P({...HOTEL,t:'20:30',memo:'귀가',how:{m:'taxi',x:'택시 약 15분'}})
+   P({...HOTEL,t:'08:45'}),
+   P({t:'09:15',n:'서밋 원 밴더빌트',k:'view',q:'SUMMIT One Vanderbilt',w:'One_Vanderbilt',ll:[40.7531,-73.9787],must:true,memo:'오전 햇빛에 거울방이 가장 밝아요. 아침이라 한산해요. 바닥이 거울이라 치마는 피하세요',how:{m:'walk',x:'도보 15분'}}),
+   P({t:'10:45',n:'그랜드센트럴 터미널',k:'pin',q:'Grand Central Terminal',w:'Grand_Central_Terminal',ll:[40.7527,-73.9772],memo:'서밋 건물과 지하로 연결. 메인 홀 천장 별자리',how:{m:'walk',x:'서밋과 연결'}}),
+   P({t:'11:15',n:'뉴욕공공도서관',k:'museum',q:'New York Public Library Stephen A. Schwarzman Building',w:'Stephen_A._Schwarzman_Building',ll:[40.7532,-73.9822],memo:'로즈 열람실',how:{m:'walk',x:'도보 6분'}}),
+   P({t:'12:15',n:'할랄가이즈',k:'food',q:'The Halal Guys 53rd and 6th',w:'The_Halal_Guys',ll:[40.7618,-73.9790],memo:'치킨 오버 라이스',how:{m:'walk',x:'6번가 따라 도보 12분'}}),
+   P({t:'13:00',n:'MoMA',k:'museum',q:'Museum of Modern Art New York',w:'Museum_of_Modern_Art',ll:[40.7614,-73.9776],must:true,memo:'고흐 별이 빛나는 밤 · 5층 하이라이트 위주로',how:{m:'walk',x:'도보 3분'}}),
+   P({...HOTEL,t:'16:00',memo:'휴식 후 17:40 출발',how:{m:'walk',x:'도보 10분'}}),
+   P({t:'18:00',n:'오얏뜨 (Oyatte)',k:'food',q:'Oyatte 125 E 39th St New York',ll:[40.7496,-73.9776],must:true,memo:'이하성 셰프 테이스팅 코스',how:{m:'taxi',x:'택시 약 15분'}}),
+   P({...HOTEL,t:'20:30',memo:'귀가 · 일찍 취침',how:{m:'taxi',x:'택시 약 15분'}})
  ]},
  {d:'12/31',w:'목',c:'#A7A9AC',t:'#13203A',title:'타임스퀘어 볼드롭',
   tip:'관람 구역 안에는 화장실도 음식도 없고 재입장이 안 돼요. 16시쯤부터 6·8번가가 통제되니 숙소 예약 확인서와 여권을 꼭 지니세요.',
