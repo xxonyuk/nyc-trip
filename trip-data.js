@@ -40,13 +40,13 @@ const DAYS=[
    P({t:'18:00',n:'닉스 vs 네츠 (매디슨스퀘어가든)',k:'ball',q:'Madison Square Garden',w:'Madison_Square_Garden',ll:[40.7505,-73.9934],memo:'뉴욕 두 팀의 라이벌전',how:{m:'walk',x:'도보 15분'}}),
    P({...HOTEL,t:'21:00',memo:'귀가',how:{m:'walk',x:'도보 15분'}})
  ]},
- {d:'12/28',w:'월',c:'#FCCC0A',t:'#13203A',title:'자연사박물관 · 다이커하이츠 조명',
-  tip:'다이커하이츠는 주택가라 조용히 구경하세요. 조명은 12/30까지만 켜져요.',
+ {d:'12/28',w:'월',c:'#FCCC0A',t:'#13203A',title:'자연사박물관 · 로켓츠 · 다이커하이츠 조명',
+  tip:'로켓츠 공연은 연말에 매진이 빨라요. 14시 회차로 미리 예매하세요. 다이커하이츠는 주택가라 조용히 구경하고, 조명은 12/30까지만 켜져요.',
   s:[
    P({...HOTEL,t:'09:30'}),
    P({t:'10:00',n:'자연사박물관',k:'museum',q:'American Museum of Natural History',w:'American_Museum_of_Natural_History',ll:[40.7813,-73.9740],must:true,memo:'공룡 화석관 · 대왕고래 모형',how:{m:'subway',x:'50 St역 C선 → 81 St역 · 약 15분'}}),
-   P({t:'14:30',n:'루즈벨트섬 트램 (선택)',k:'view',q:'Roosevelt Island Tramway Manhattan',w:'Roosevelt_Island_Tramway',ll:[40.7613,-73.9645],memo:'메트로카드로 타는 케이블카. 이스트강 풍경',how:{m:'taxi',x:'택시 약 15분'}}),
-   P({t:'17:30',n:'다이커하이츠 크리스마스 조명',k:'tree',q:'Dyker Heights Christmas Lights 84th Street Brooklyn',w:'Dyker_Heights,_Brooklyn',ll:[40.6205,-74.0130],must:true,memo:'투어 버스 이용 시 브라이언트파크 근처에서 출발',how:{m:'subway',x:'R선 → 86 St역 · 약 1시간'}}),
+   P({t:'14:00',n:'로켓츠 크리스마스 스펙태큘러',k:'star',q:'Radio City Music Hall',w:'Radio_City_Music_Hall',ll:[40.7600,-73.9800],must:true,memo:'라디오시티 뮤직홀 · 연말 시즌에만 하는 공연 · 약 90분. 30분 전 입장',how:{m:'subway',x:'81 St역 B·D선 → 47-50 Sts 록펠러센터역 · 약 15분'}}),
+   P({t:'17:30',n:'다이커하이츠 크리스마스 조명',k:'tree',q:'Dyker Heights Christmas Lights 84th Street Brooklyn',w:'Dyker_Heights,_Brooklyn',ll:[40.6205,-74.0130],must:true,memo:'공연 끝나고 16:15쯤 출발. 투어 버스 이용 시 브라이언트파크 근처에서 출발',how:{m:'subway',x:'49 St역 R선 → 86 St역 · 약 1시간'}}),
    P({...HOTEL,t:'20:30',memo:'귀가',how:{m:'subway',x:'R선 약 1시간'}})
  ]},
  {d:'12/29',w:'화',c:'#00933C',t:'#fff',title:'베슬 · 하이라인 · 엣지 · 피터루거 · 엠파이어',
@@ -92,8 +92,7 @@ const DAYS=[
    P({t:'08:00',n:'페블비치',k:'bridge',q:'Pebble Beach DUMBO Brooklyn',w:'Brooklyn_Bridge_Park',ll:[40.7037,-73.9915],memo:'브루클린 다리 배경 사진은 여기서',how:{m:'walk',x:'도보 3분'}}),
    P({...HOTEL,t:'09:30',memo:'아침 먹고 낮잠',how:{m:'taxi',x:'택시·우버 약 20분'}}),
    P({t:'12:30',n:'한인타운 떡국',k:'food',q:'Koreatown 32nd Street New York',w:'Koreatown,_Manhattan',ll:[40.7478,-73.9864],memo:'새해 첫 끼',how:{m:'walk',x:'도보 15분'}}),
-   P({t:'15:30',n:'라디오시티 로켓츠 공연 (선택)',k:'star',q:'Radio City Music Hall',w:'Radio_City_Music_Hall',ll:[40.7600,-73.9800],memo:'크리스마스 스펙태큘러. 1/1 공연 여부와 시간 확인',how:{m:'walk',x:'도보 20분'}}),
-   P({...HOTEL,t:'18:00',memo:'휴식',how:{m:'walk',x:'도보 10분'}})
+   P({...HOTEL,t:'14:00',memo:'휴식 · 자유 시간',how:{m:'walk',x:'도보 15분'}})
  ]},
  {d:'1/2',w:'토',c:'#6CBE45',t:'#13203A',title:'다운타운 산책 · 헬기 투어 · 출국',
   tip:'1/3 00:30 출발은 1/2 밤 비행기예요. 헬기는 날씨로 취소될 수 있으니 환불 규정을 확인하세요.',
