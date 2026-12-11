@@ -65,16 +65,16 @@ const DAYS=[
    P({...HOTEL,t:'20:30',memo:'귀가',how:{m:'taxi',x:'택시·우버 약 30분'}})
  ]},
  {d:'12/30',w:'수',c:'#B933AD',t:'#fff',title:'그랜드센트럴 · 도서관 · MoMA · 오얏뜨',
-  tip:'메트는 수요일 휴관이에요. 오전이 여유로우니 늦잠 자도 돼요. 내일 볼드롭이 있으니 일찍 주무세요.',
+  tip:'오얏뜨가 21:00 예약이라 저녁이 늦어요. 오후에 숙소에서 충분히 쉬고, 출발 전에 가볍게 간식을 드세요. 내일 볼드롭이 있으니 다음 날 오전은 늦잠으로 비워 두세요.',
   s:[
    P({...HOTEL,t:'10:15'}),
    P({t:'10:45',n:'그랜드센트럴 터미널',k:'pin',q:'Grand Central Terminal',w:'Grand_Central_Terminal',ll:[40.7527,-73.9772],memo:'메인 홀 천장 별자리 · 지하 푸드코트',how:{m:'walk',x:'도보 15분'}}),
    P({t:'11:15',n:'뉴욕공공도서관',k:'museum',q:'New York Public Library Stephen A. Schwarzman Building',w:'Stephen_A._Schwarzman_Building',ll:[40.7532,-73.9822],memo:'로즈 열람실',how:{m:'walk',x:'도보 6분'}}),
    P({t:'12:15',n:'할랄가이즈',k:'food',q:'The Halal Guys 53rd and 6th',w:'The_Halal_Guys',ll:[40.7618,-73.9790],memo:'치킨 오버 라이스',how:{m:'walk',x:'6번가 따라 도보 12분'}}),
    P({t:'13:00',n:'MoMA',k:'museum',q:'Museum of Modern Art New York',w:'Museum_of_Modern_Art',ll:[40.7614,-73.9776],must:true,memo:'고흐 별이 빛나는 밤 · 5층 하이라이트 위주로',how:{m:'walk',x:'도보 3분'}}),
-   P({...HOTEL,t:'16:00',memo:'휴식 후 17:40 출발',how:{m:'walk',x:'도보 10분'}}),
-   P({t:'18:00',n:'오얏뜨 (Oyatte)',k:'food',q:'Oyatte 125 E 39th St New York',ll:[40.7496,-73.9776],must:true,rsv:true,memo:'✅ 18:00 예약. 이하성 셰프 테이스팅 코스',how:{m:'taxi',x:'택시 약 15분'}}),
-   P({...HOTEL,t:'20:30',memo:'귀가 · 일찍 취침',how:{m:'taxi',x:'택시 약 15분'}})
+   P({...HOTEL,t:'16:00',memo:'휴식 후 20:40 출발',how:{m:'walk',x:'도보 10분'}}),
+   P({t:'21:00',n:'오얏뜨 (Oyatte)',k:'food',q:'Oyatte 125 E 39th St New York',ll:[40.7496,-73.9776],must:true,rsv:true,memo:'✅ 21:00 예약 (1인). 이하성 셰프 테이스팅 코스 + 와인 페어링. 예약금 결제 완료',how:{m:'taxi',x:'택시 약 15분'}}),
+   P({...HOTEL,t:'23:30',memo:'귀가',how:{m:'taxi',x:'택시 약 15분'}})
  ]},
  {d:'12/31',w:'목',c:'#A7A9AC',t:'#13203A',title:'타임스퀘어 볼드롭',
   tip:'관람 구역 안에는 화장실도 음식도 없고 재입장이 안 돼요. 16시쯤부터 6·8번가가 통제되니 숙소 예약 확인서와 여권을 꼭 지니세요.',
