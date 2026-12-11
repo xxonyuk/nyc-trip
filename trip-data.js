@@ -50,18 +50,17 @@ const DAYS=[
    P({t:'17:30',n:'다이커하이츠 크리스마스 조명',k:'tree',q:'Dyker Heights Christmas Lights 84th Street Brooklyn',w:'Dyker_Heights,_Brooklyn',ll:[40.6205,-74.0130],must:true,memo:'공연 끝나고 16:15쯤 출발. 투어 버스 이용 시 브라이언트파크 근처에서 출발',how:{m:'subway',x:'49 St역 R선 → 86 St역 · 약 1시간'}}),
    P({...HOTEL,t:'20:30',memo:'귀가',how:{m:'subway',x:'R선 약 1시간'}})
  ]},
- {d:'12/29',w:'화',c:'#00933C',t:'#fff',title:'베슬 · 하이라인 · 엣지 · 피터루거 · 엠파이어',
-  tip:'피터루거 18:15 예약. 결제 수단은 미리 확인하세요(현금 챙기면 안전). 베슬+엣지 묶음표는 10% 할인.',
+ {d:'12/29',w:'화',c:'#00933C',t:'#fff',title:'베슬 · 하이라인 · 첼시 · 피터루거',
+  tip:'피터루거 18:15 예약. 결제 수단은 미리 확인하세요(현금 챙기면 안전). 오후에 숙소에서 쉬었다가 17:30에 브루클린으로 출발해요.',
   s:[
    P({...HOTEL,t:'10:30'}),
    P({t:'11:00',n:'베슬',k:'view',q:'Vessel Hudson Yards',w:'Vessel_(structure)',ll:[40.7538,-74.0022],must:true,memo:'개관 직후라 계단 사진이 한산해요',how:{m:'subway',x:'7선 → 34 St-Hudson Yards역 · 약 15분'}}),
    P({t:'12:00',n:'하이라인',k:'park',q:'High Line 30th Street entrance',w:'High_Line',ll:[40.7520,-74.0030],memo:'남쪽으로 산책',how:{m:'walk',x:'도보 3분'}}),
    P({t:'12:45',n:'첼시마켓',k:'food',q:'Chelsea Market',w:'Chelsea_Market',ll:[40.7424,-74.0061],memo:'Los Tacos No.1 추천',how:{m:'walk',x:'하이라인 따라 도보 20분'}}),
    P({t:'13:45',n:'리틀아일랜드',k:'park',q:'Little Island New York',w:'Little_Island_at_Pier_55',ll:[40.7420,-74.0103],memo:'허드슨강 위 공원 · 무료',how:{m:'walk',x:'도보 5분'}}),
-   P({t:'15:30',n:'엣지 전망대 노을',k:'view',q:'Edge NYC Hudson Yards',w:'30_Hudson_Yards',ll:[40.7537,-74.0011],must:true,memo:'해 지기 60~90분 전 입장. 17:30에 피터루거로 출발',how:{m:'walk',x:'도보 20분 또는 택시'}}),
-   P({t:'18:15',n:'피터루거 스테이크하우스',k:'food',q:'Peter Luger Steak House Brooklyn',w:'Peter_Luger_Steak_House',ll:[40.7099,-73.9623],must:true,rsv:true,memo:'✅ 18:15 예약. 혼자면 싱글 스테이크 + 사이드 1개',how:{m:'taxi',x:'택시·우버 약 35분 (퇴근시간)'}}),
-   P({t:'20:30',n:'엠파이어스테이트빌딩 야경',k:'view',q:'Empire State Building',w:'Empire_State_Building',ll:[40.7484,-73.9857],must:true,memo:'늦은 시간이라 한산해요. 새벽 2시까지 운영',how:{m:'taxi',x:'택시·우버 약 25분'}}),
-   P({...HOTEL,t:'21:45',memo:'귀가',how:{m:'walk',x:'도보 20분'}})
+   P({...HOTEL,t:'15:00',memo:'휴식. 17:30에 피터루거로 출발',how:{m:'taxi',x:'택시·우버 약 15분'}}),
+   P({t:'18:15',n:'피터루거 스테이크하우스',k:'food',q:'Peter Luger Steak House Brooklyn',w:'Peter_Luger_Steak_House',ll:[40.7099,-73.9623],must:true,rsv:true,memo:'✅ 18:15 예약. 혼자면 싱글 스테이크 + 사이드 1개',how:{m:'taxi',x:'택시·우버 약 35~45분 (퇴근시간)'}}),
+   P({...HOTEL,t:'20:30',memo:'귀가',how:{m:'taxi',x:'택시·우버 약 30분'}})
  ]},
  {d:'12/30',w:'수',c:'#B933AD',t:'#fff',title:'그랜드센트럴 · 도서관 · MoMA · 오얏뜨',
   tip:'메트는 수요일 휴관이에요. 오전이 여유로우니 늦잠 자도 돼요. 내일 볼드롭이 있으니 일찍 주무세요.',
