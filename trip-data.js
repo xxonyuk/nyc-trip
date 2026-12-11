@@ -41,14 +41,16 @@ const DAYS=[
    P({t:'18:00',n:'닉스 vs 네츠 (매디슨스퀘어가든)',k:'ball',q:'Madison Square Garden',w:'Madison_Square_Garden',ll:[40.7505,-73.9934],must:true,memo:'숙소 안 들르고 바로. 뉴욕 두 팀의 라이벌전',how:{m:'taxi',x:'택시·우버 약 20분'}}),
    P({...HOTEL,t:'21:00',memo:'귀가',how:{m:'walk',x:'도보 15분'}})
  ]},
- {d:'12/28',w:'월',c:'#FCCC0A',t:'#13203A',title:'메트 · 로켓츠 · 다이커하이츠 조명',
-  tip:'로켓츠 공연은 연말에 매진이 빨라요. 14시 회차로 미리 예매하세요. 다이커하이츠는 주택가라 조용히 구경하고, 조명은 12/30까지만 켜져요.',
+ {d:'12/28',w:'월',c:'#FCCC0A',t:'#13203A',title:'메트 · 로켓츠 · 엣지 · 다이커하이츠 · 엠파이어',
+  tip:'가장 빡빡한 날이에요. 로켓츠는 14시 회차로 미리 예매하고, 엣지는 16:00 전후 시간 지정 티켓으로 잡으세요(일몰 16:35). 지치면 다이커하이츠를 빼고 엣지 → 저녁 → 엠파이어로 가면 여유로워요.',
   s:[
    P({...HOTEL,t:'09:30'}),
    P({t:'10:00',n:'메트로폴리탄 미술관',k:'museum',q:'The Metropolitan Museum of Art',w:'Metropolitan_Museum_of_Art',ll:[40.7794,-73.9632],must:true,memo:'개관 시간에 맞춰 입장. 하이라이트 위주로, 안에서 점심',how:{m:'taxi',x:'택시 약 15분'}}),
    P({t:'14:00',n:'로켓츠 크리스마스 스펙태큘러',k:'star',q:'Radio City Music Hall',w:'Radio_City_Music_Hall',ll:[40.7600,-73.9800],must:true,memo:'라디오시티 뮤직홀 · 연말 시즌에만 하는 공연 · 약 90분. 30분 전 입장',how:{m:'taxi',x:'택시 약 15분'}}),
-   P({t:'17:30',n:'다이커하이츠 크리스마스 조명',k:'tree',q:'Dyker Heights Christmas Lights 84th Street Brooklyn',w:'Dyker_Heights,_Brooklyn',ll:[40.6205,-74.0130],must:true,memo:'공연 끝나고 16:15쯤 출발. 투어 버스 이용 시 브라이언트파크 근처에서 출발',how:{m:'subway',x:'49 St역 R선 → 86 St역 · 약 1시간'}}),
-   P({...HOTEL,t:'20:30',memo:'귀가',how:{m:'subway',x:'R선 약 1시간'}})
+   P({t:'16:00',n:'엣지 전망대 노을',k:'view',q:'Edge NYC Hudson Yards',w:'30_Hudson_Yards',ll:[40.7537,-74.0011],must:true,memo:'공연 끝나면(15:30쯤) 바로 택시. 일몰 16:35 · 17:15에 출발',how:{m:'taxi',x:'택시·우버 약 15~20분'}}),
+   P({t:'18:15',n:'다이커하이츠 크리스마스 조명',k:'tree',q:'Dyker Heights Christmas Lights 84th Street Brooklyn',w:'Dyker_Heights,_Brooklyn',ll:[40.6205,-74.0130],must:true,memo:'주택가라 조용히 구경. 저녁은 근처 86가에서. 조명은 12/30까지',how:{m:'taxi',x:'택시·우버 약 50분 (지하철은 R선 약 1시간 10분)'}}),
+   P({t:'20:45',n:'엠파이어스테이트빌딩 야경',k:'view',q:'Empire State Building',w:'Empire_State_Building',ll:[40.7484,-73.9857],must:true,memo:'늦은 시간이라 한산해요. 새벽 2시까지 운영',how:{m:'taxi',x:'택시·우버 약 45분'}}),
+   P({...HOTEL,t:'22:00',memo:'귀가',how:{m:'walk',x:'도보 20분'}})
  ]},
  {d:'12/29',w:'화',c:'#00933C',t:'#fff',title:'베슬 · 하이라인 · 첼시 · 피터루거',
   tip:'피터루거 18:15 예약. 결제 수단은 미리 확인하세요(현금 챙기면 안전). 오후에 숙소에서 쉬었다가 17:30에 브루클린으로 출발해요.',
