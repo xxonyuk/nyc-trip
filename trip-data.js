@@ -64,15 +64,16 @@ const DAYS=[
    P({t:'18:15',n:'피터루거 스테이크하우스',k:'food',q:'Peter Luger Steak House Brooklyn',w:'Peter_Luger_Steak_House',ll:[40.7099,-73.9623],must:true,rsv:true,memo:'✅ 18:15 예약. 혼자면 싱글 스테이크 + 사이드 1개',how:{m:'taxi',x:'택시·우버 약 35~45분 (퇴근시간)'}}),
    P({...HOTEL,t:'20:30',memo:'귀가',how:{m:'taxi',x:'택시·우버 약 30분'}})
  ]},
- {d:'12/30',w:'수',c:'#B933AD',t:'#fff',title:'그랜드센트럴 · 도서관 · MoMA · 오얏뜨',
-  tip:'오얏뜨가 21:00 예약이라 저녁이 늦어요. 오후에 숙소에서 충분히 쉬고, 출발 전에 가볍게 간식을 드세요. 내일 볼드롭이 있으니 다음 날 오전은 늦잠으로 비워 두세요.',
+ {d:'12/30',w:'수',c:'#B933AD',t:'#fff',title:'그랜드센트럴 · 도서관 · MoMA · 소호 쇼핑 · 오얏뜨',
+  tip:'오얏뜨가 21:00 예약이라 저녁이 늦어요. 소호에서 쇼핑하고 숙소에서 잠깐 쉬었다가 가세요. 출발 전에 가볍게 간식을 드세요. 내일 볼드롭이 있으니 다음 날 오전은 늦잠으로 비워 두세요.',
   s:[
    P({...HOTEL,t:'10:15'}),
    P({t:'10:45',n:'그랜드센트럴 터미널',k:'pin',q:'Grand Central Terminal',w:'Grand_Central_Terminal',ll:[40.7527,-73.9772],memo:'메인 홀 천장 별자리 · 지하 푸드코트',how:{m:'walk',x:'도보 15분'}}),
    P({t:'11:15',n:'뉴욕공공도서관',k:'museum',q:'New York Public Library Stephen A. Schwarzman Building',w:'Stephen_A._Schwarzman_Building',ll:[40.7532,-73.9822],memo:'로즈 열람실',how:{m:'walk',x:'도보 6분'}}),
    P({t:'12:15',n:'할랄가이즈',k:'food',q:'The Halal Guys 53rd and 6th',w:'The_Halal_Guys',ll:[40.7618,-73.9790],memo:'치킨 오버 라이스',how:{m:'walk',x:'6번가 따라 도보 12분'}}),
    P({t:'13:00',n:'MoMA',k:'museum',q:'Museum of Modern Art New York',w:'Museum_of_Modern_Art',ll:[40.7614,-73.9776],must:true,memo:'고흐 별이 빛나는 밤 · 5층 하이라이트 위주로',how:{m:'walk',x:'도보 3분'}}),
-   P({...HOTEL,t:'16:00',memo:'휴식 후 20:40 출발',how:{m:'walk',x:'도보 10분'}}),
+   P({t:'16:30',n:'소호 쇼핑 · 슈프림',k:'shop',q:'Supreme 190 Bowery New York',ll:[40.7215,-73.9935],memo:'슈프림(190 Bowery) + 소호 매장들. 연말 영업시간 미리 확인 · 19:00쯤 마무리',how:{m:'subway',x:'5 Av/53 St역 E선 → Spring St역 · 약 20분'}}),
+   P({...HOTEL,t:'19:30',memo:'쇼핑백 두고 휴식 · 20:40 출발',how:{m:'taxi',x:'택시·우버 약 25분'}}),
    P({t:'21:00',n:'오얏뜨 (Oyatte)',k:'food',q:'Oyatte 125 E 39th St New York',ll:[40.7496,-73.9776],must:true,rsv:true,memo:'✅ 21:00 예약 (1인). 이하성 셰프 테이스팅 코스 + 와인 페어링. 예약금 결제 완료',how:{m:'taxi',x:'택시 약 15분'}}),
    P({...HOTEL,t:'23:30',memo:'귀가',how:{m:'taxi',x:'택시 약 15분'}})
  ]},
