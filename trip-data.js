@@ -51,8 +51,8 @@ const DAYS=[
    P({t:'18:15',n:'다이커하이츠 크리스마스 조명',k:'tree',q:'Dyker Heights Christmas Lights 84th Street Brooklyn',w:'Dyker_Heights,_Brooklyn',ll:[40.6205,-74.0130],must:true,memo:'주택가라 조용히 구경. 저녁은 근처 86가에서. 조명은 12/30까지',how:{m:'taxi',x:'택시·우버 약 50분 (지하철은 R선 약 1시간 10분)'}}),
    P({...HOTEL,t:'20:30',memo:'귀가',how:{m:'taxi',x:'택시·우버 약 50분 (R선 약 1시간)'}})
  ]},
- {d:'12/29',w:'화',c:'#00933C',t:'#fff',title:'다운타운 · 자유의여신상 · 브루클린 브릿지 · 덤보 · 피터루거',
-  tip:'자유의여신상 페디스털은 14:00 배 예약이 필요해요(남은 자리 적음, 신분증 지참). 크라운은 여행 기간 내내 매진이에요. 페리에서 내리면 브루클린 브릿지를 걸어서 건너며 노을(16:35)을 보고, 덤보를 거쳐 피터루거로 가요. 엘리스섬은 시간이 안 돼서 뺐어요.',
+ {d:'12/29',w:'화',c:'#00933C',t:'#fff',title:'다운타운 · 자유의여신상 · 브루클린 브릿지 · 덤보 · 페리 · 피터루거',
+  tip:'자유의여신상 페디스털은 14:00 배 예약이 필요해요(남은 자리 적음, 신분증 지참). 크라운은 여행 기간 내내 매진이에요. 페리에서 내리면 브루클린 브릿지를 걸어서 건너며 노을(16:35)을 보고, 덤보에서 NYC 페리를 타고 강 위 야경을 보며 피터루거로 가요. 엘리스섬은 시간이 안 돼서 뺐어요.',
   s:[
    P({...HOTEL,t:'10:00',memo:'50 St역에서 1선 탑승'}),
    P({t:'10:30',n:'월스트리트 황소상',k:'pin',q:'Charging Bull New York',w:'Charging_Bull',ll:[40.7056,-74.0134],memo:'아침이라 사진 줄이 짧아요',how:{m:'subway',x:'1선 → Rector St역, 도보 5분 · 약 25분'}}),
@@ -61,9 +61,10 @@ const DAYS=[
    P({t:'14:15',n:'자유의여신상 페디스털',book:'statuecitycruises.com · New York (Battery Park) → Pedestal Reserve · 12/29 2:00 PM · $26.30 · 남은 자리 적음',k:'statue',q:'Statue of Liberty',w:'Statue_of_Liberty',ll:[40.6892,-74.0445],must:true,memo:'받침대 안 전망대까지 올라가요. 큰 가방은 사물함에',noroute:true,how:{m:'ferry',x:'페리 약 15분'}}),
    P({t:'16:00',n:'브루클린 브릿지 맨해튼 입구',k:'bridge',q:'Brooklyn Bridge Pedestrian Entrance Manhattan',w:'Brooklyn_Bridge',ll:[40.7123,-74.0040],memo:'15:30쯤 배를 타고 배터리파크로 복귀(엘리스섬은 내리지 않고 통과)',how:{m:'taxi',x:'페리 복귀 후 택시 약 10분'}}),
    P({t:'16:35',n:'🌇 다리 위 노을',k:'sunrise',q:'Brooklyn Bridge',w:'Brooklyn_Bridge',ll:[40.7061,-73.9969],must:true,memo:'걸어서 건너며 노을. 뒤돌아보면 맨해튼 스카이라인',how:{m:'walk',x:'도보 약 30분 (다리 건너기)'}}),
-   P({t:'17:05',n:'덤보 워싱턴 스트리트',k:'bridge',q:'Washington Street DUMBO Brooklyn',w:'Dumbo,_Brooklyn',ll:[40.7033,-73.9894],must:true,memo:'맨해튼 다리가 배경인 그 골목',how:{m:'walk',x:'도보 10분'}}),
-   P({t:'17:20',n:'페블비치 · 제인스 캐러셀',k:'bridge',q:'Pebble Beach DUMBO Brooklyn',w:'Brooklyn_Bridge_Park',ll:[40.7037,-73.9915],memo:'맨해튼 야경 배경 사진 · 17:50에 택시 출발',how:{m:'walk',x:'도보 3분'}}),
-   P({t:'18:15',n:'피터루거 스테이크하우스',k:'food',q:'Peter Luger Steak House Brooklyn',w:'Peter_Luger_Steak_House',ll:[40.7099,-73.9623],must:true,rsv:true,memo:'✅ 18:15 예약. 혼자면 싱글 스테이크 + 사이드 1개',how:{m:'taxi',x:'택시·우버 약 15~20분'}}),
+   P({t:'16:50',n:'덤보 워싱턴 스트리트',k:'bridge',q:'Washington Street DUMBO Brooklyn',w:'Dumbo,_Brooklyn',ll:[40.7033,-73.9894],must:true,memo:'맨해튼 다리가 배경인 그 골목',how:{m:'walk',x:'도보 10분'}}),
+   P({t:'17:05',n:'페블비치 · 제인스 캐러셀',k:'bridge',q:'Pebble Beach DUMBO Brooklyn',w:'Brooklyn_Bridge_Park',ll:[40.7037,-73.9915],memo:'맨해튼 야경 배경 사진',how:{m:'walk',x:'도보 3분'}}),
+   P({t:'17:31',n:'NYC 페리 · 덤보 선착장',k:'ferry',q:'NYC Ferry DUMBO Fulton Ferry Landing',w:'NYC_Ferry',ll:[40.7034,-73.9946],memo:'이스트리버 노선 17:31 출발 (놓치면 17:55) → 사우스 윌리엄스버그 17:41 도착. 표는 NYC Ferry 앱이나 선착장 키오스크에서. 연말 시간표 변동 확인',how:{m:'walk',x:'도보 3분'}}),
+   P({t:'18:15',n:'피터루거 스테이크하우스',k:'food',q:'Peter Luger Steak House Brooklyn',w:'Peter_Luger_Steak_House',ll:[40.7099,-73.9623],must:true,rsv:true,memo:'✅ 18:15 예약. 혼자면 싱글 스테이크 + 사이드 1개',how:{m:'ferry',x:'페리 10분 → 사우스 윌리엄스버그 하선, 도보 약 10분'}}),
    P({...HOTEL,t:'20:30',memo:'귀가',how:{m:'taxi',x:'택시·우버 약 30분'}})
  ]},
  {d:'12/30',w:'수',c:'#B933AD',t:'#fff',title:'그랜드센트럴 · 도서관 · MoMA · 소호 쇼핑 · 오얏뜨',
@@ -91,7 +92,7 @@ const DAYS=[
   tip:'볼드롭 다음 날이라 짧게 자고 나가요. 엠파이어에서 새해 첫 아침을 보고, 바로 옆 한인타운에서 떡국 먹고 숙소에서 푹 자요. 공휴일이라 쉬는 가게가 많아요.',
   s:[
    P({...HOTEL,t:'06:55',memo:'따뜻하게 입고 출발. 공휴일 새벽이라 택시가 편해요'}),
-   P({t:'07:30',n:'🌅 엠파이어스테이트 새해 아침 (얼리 액세스)',book:'esbnyc.com · 86th Floor Observation Deck · 1/1 7:30 AM Early Access · $69 (102층 추가 시 $107)',k:'sunrise',q:'Empire State Building',w:'Empire_State_Building',ll:[40.7484,-73.9857],must:true,memo:'07:30 얼리 액세스 · 일반 개장 30분 전 입장 · 일출 07:20 직후라 아침 햇살에 물든 맨해튼. 86층 야외 전망대',how:{m:'taxi',x:'택시 약 10분 (도보 20분)'}}),
+   P({t:'07:30',n:'🌅 엠파이어스테이트 새해 아침 (얼리 액세스)',book:'esbnyc.com · 86th Floor Observation Deck · 1/1 7:30 AM Early Access · $69 (102층 추가 시 $107)',k:'sunrise',q:'Empire State Building',w:'Empire_State_Building',ll:[40.7484,-73.9857],must:true,rsv:true,memo:'✅ 07:30 얼리 액세스 예약 · 일반 개장 30분 전 입장 · 일출 07:20 직후라 아침 햇살에 물든 맨해튼. 86층 야외 전망대',how:{m:'taxi',x:'택시 약 10분 (도보 20분)'}}),
    P({t:'09:00',n:'한인타운 떡국',k:'food',q:'Koreatown 32nd Street New York',w:'Koreatown,_Manhattan',ll:[40.7478,-73.9864],memo:'새해 첫 끼. 아침부터 여는 24시간 식당 위주로',how:{m:'walk',x:'도보 3분'}}),
    P({...HOTEL,t:'10:00',memo:'낮잠 · 이후 자유 시간',how:{m:'walk',x:'도보 15분'}})
  ]},
