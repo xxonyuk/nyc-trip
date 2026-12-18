@@ -85,21 +85,20 @@ const DAYS=[
    P({...HOTEL,t:'11:00',memo:'늦잠 → 든든한 브런치 → 화장실 마지막으로'}),
    P({t:'12:00',n:'8번가 쪽 관람 구역 입구',k:'pin',q:'8th Avenue and West 49th Street New York',w:'Times_Square',ll:[40.7613,-73.9871],must:true,memo:'49가 또는 45가 입구로 줄 서기. 핫팩·보조배터리·간식',how:{m:'walk',x:'도보 2분'}}),
    P({t:'23:59',n:'🎆 볼드롭',k:'ball',q:'One Times Square',w:'Times_Square_Ball',ll:[40.7564,-73.9862],must:true,memo:'15시 개방 · 18시 공식 행사 시작 · 자정에 컨페티',how:{m:'walk',x:'관람 구역 안에서 대기'}}),
-   P({...HOTEL,t:'00:30',memo:'바로 취침. 다음 날은 늦잠',how:{m:'walk',x:'도보 약 10분'}})
+   P({...HOTEL,t:'00:30',memo:'바로 취침. 다음 날 06:55 출발 (알람!)',how:{m:'walk',x:'도보 약 10분'}})
  ]},
- {d:'1/1',w:'금',c:'#996633',t:'#fff',title:'새해 늦잠 · 한인타운 떡국 · 자유 시간',
-  tip:'볼드롭 다음 날이라 오전은 푹 쉬어요. 공휴일이라 쉬는 가게가 많고 지하철 배차가 뜸해요.',
+ {d:'1/1',w:'금',c:'#996633',t:'#fff',title:'엠파이어 새해 아침 · 한인타운 떡국 · 휴식',
+  tip:'볼드롭 다음 날이라 짧게 자고 나가요. 엠파이어에서 새해 첫 아침을 보고, 바로 옆 한인타운에서 떡국 먹고 숙소에서 푹 자요. 공휴일이라 쉬는 가게가 많아요.',
   s:[
-   P({...HOTEL,t:'11:30',memo:'늦잠'}),
-   P({t:'12:30',n:'한인타운 떡국',k:'food',q:'Koreatown 32nd Street New York',w:'Koreatown,_Manhattan',ll:[40.7478,-73.9864],memo:'새해 첫 끼',how:{m:'walk',x:'도보 15분'}}),
-   P({...HOTEL,t:'14:00',memo:'휴식 · 자유 시간',how:{m:'walk',x:'도보 15분'}})
+   P({...HOTEL,t:'06:55',memo:'따뜻하게 입고 출발. 공휴일 새벽이라 택시가 편해요'}),
+   P({t:'07:30',n:'🌅 엠파이어스테이트 새해 아침 (얼리 액세스)',k:'sunrise',q:'Empire State Building',w:'Empire_State_Building',ll:[40.7484,-73.9857],must:true,memo:'07:30 얼리 액세스 · 일반 개장 30분 전 입장 · 일출 07:20 직후라 아침 햇살에 물든 맨해튼. 86층 야외 전망대',how:{m:'taxi',x:'택시 약 10분 (도보 20분)'}}),
+   P({t:'09:00',n:'한인타운 떡국',k:'food',q:'Koreatown 32nd Street New York',w:'Koreatown,_Manhattan',ll:[40.7478,-73.9864],memo:'새해 첫 끼. 아침부터 여는 24시간 식당 위주로',how:{m:'walk',x:'도보 3분'}}),
+   P({...HOTEL,t:'10:00',memo:'낮잠 · 이후 자유 시간',how:{m:'walk',x:'도보 15분'}})
  ]},
- {d:'1/2',w:'토',c:'#6CBE45',t:'#13203A',title:'엠파이어 일출 · 다운타운 산책 · 헬기 투어 · 출국',
-  tip:'엠파이어 일출 티켓은 환불·변경이 안 될 수 있으니 규정을 확인하고 사세요. 1/3 00:30 출발은 1/2 밤 비행기예요. 헬기는 날씨로 취소될 수 있어요.',
+ {d:'1/2',w:'토',c:'#6CBE45',t:'#13203A',title:'다운타운 산책 · 헬기 투어 · 출국',
+  tip:'1/3 00:30 출발은 1/2 밤 비행기예요. 헬기는 날씨로 취소될 수 있으니 환불 규정을 확인하세요.',
   s:[
-   P({...HOTEL,t:'06:05',memo:'따뜻하게 입고 출발'}),
-   P({t:'06:30',n:'🌅 엠파이어스테이트 일출 (스타벅스 리저브)',k:'sunrise',q:'Empire State Building',w:'Empire_State_Building',ll:[40.7484,-73.9857],must:true,memo:'06:30 입장 · 일출 07:20 · 86층 야외 전망대 개장 전 입장 + 커피와 페이스트리 포함',how:{m:'walk',x:'도보 20분 (또는 택시 10분)'}}),
-   P({...HOTEL,t:'08:30',memo:'아침 먹고 짐 싸기 · 11:00 체크아웃 후 짐 맡기고 출발',how:{m:'walk',x:'도보 20분'}}),
+   P({...HOTEL,t:'11:00',memo:'체크아웃 · 짐 맡기기'}),
    P({t:'11:30',n:'소호',k:'shop',q:'SoHo Broadway and Prince Street New York',w:'SoHo,_Manhattan',ll:[40.7246,-73.9985],memo:'쇼핑 거리',how:{m:'subway',x:'R선 → Prince St역 · 약 20분'}}),
    P({t:'12:15',n:'워싱턴스퀘어 공원',k:'park',q:'Washington Square Park',w:'Washington_Square_Park',ll:[40.7308,-73.9973],how:{m:'walk',x:'도보 10분'}}),
    P({t:'13:00',n:'카츠 델리',k:'food',q:"Katz's Delicatessen",w:"Katz's_Delicatessen",ll:[40.7223,-73.9874],must:true,memo:'파스트라미 샌드위치',how:{m:'taxi',x:'택시 10분 또는 도보 20분'}}),
