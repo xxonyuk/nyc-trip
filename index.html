@@ -74,6 +74,7 @@ h1{margin:0;font-size:26px;line-height:1.2;font-weight:700}
 .tag{font-size:11px;padding:1px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-weight:500}
 .tag.must{background:var(--dc);color:var(--dct)}
 .tag.rsv{background:#1E8E3E;color:#fff}
+.tag.book{background:#E8710A;color:#fff}
 .memo{font-size:13px;color:var(--muted);margin:0}
 .actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
 .actions .btn{padding:5px 10px;font-size:12px}
@@ -228,8 +229,9 @@ function render(idx){
     list+=`<article class="stop" id="stop-${i}" data-i="${i}">
       <div class="thumb" data-w="${s.w||''}">${svgI(s.k)}<span class="num ${s.hotel?'h':''}">${s._n}</span></div>
       <div class="sbody">
-        <div class="srow"><span class="time">${esc(s.t)}</span><span class="name">${esc(s.n)}</span>${s.rsv?'<span class="tag rsv">예약완료</span>':''}${s.must?'<span class="tag must">필수</span>':''}${/선택/.test(s.n)?'<span class="tag">선택</span>':''}</div>
+        <div class="srow"><span class="time">${esc(s.t)}</span><span class="name">${esc(s.n)}</span>${s.rsv?'<span class="tag rsv">예약완료</span>':''}${s.book&&!s.rsv?'<span class="tag book">예약 필요</span>':''}${s.must?'<span class="tag must">필수</span>':''}${/선택/.test(s.n)?'<span class="tag">선택</span>':''}</div>
         ${s.memo?`<p class="memo">${esc(s.memo)}</p>`:''}
+        ${s.book&&!s.rsv?`<p class="memo">🎟 ${esc(s.book)}</p>`:''}
         <div class="actions"><a class="btn" href="${placeURL(s.q)}" target="_blank" rel="noopener">${I_MAP}구글맵</a></div>
       </div></article>`;});
   const D=['일','월','화','수','목','금','토'];

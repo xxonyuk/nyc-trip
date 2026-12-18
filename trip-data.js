@@ -1,6 +1,6 @@
 // 뉴욕 연말 여행 일정 데이터 — index.html(지도)과 table.html(표)이 같이 씀. 일정 수정은 여기서만.
 // 필드: t 시간 · n 장소 · k 아이콘 · q 구글맵 검색어 · w 위키 문서 · ll 좌표 · memo 메모
-//       must 필수 · rsv 예약완료 · nomap 지도 제외 · noroute 동선 제외 · how {m: walk|subway|taxi|ferry, x: 설명}
+//       must 필수 · rsv 예약완료 · book 예약 방법(예약 전이면 '예약 필요' 표시) · nomap 지도 제외 · noroute 동선 제외 · how {m: walk|subway|taxi|ferry, x: 설명}
 const HOTEL={n:'숙소 JGSTAY',k:'hotel',q:'JGSTAY Times Square 765 8th Ave New York',ll:[40.7600,-73.9877],hotel:true};
 const P=(o)=>o;
 const DAYS=[
@@ -20,7 +20,7 @@ const DAYS=[
   tip:'서쪽 허드슨야드에서 첼시까지 걸어 내려가는 날이에요. 탑오브더락 16:00 예약이라 숙소에서 쉬었다가 15:45에 나가면 돼요.',
   s:[
    P({...HOTEL,t:'09:30'}),
-   P({t:'10:00',n:'베슬',k:'view',q:'Vessel Hudson Yards',w:'Vessel_(structure)',ll:[40.7538,-74.0022],must:true,memo:'개관 직후라 계단 사진이 한산해요. 입장권 온라인 예매',how:{m:'subway',x:'7선 → 34 St-Hudson Yards역 · 약 15분'}}),
+   P({t:'10:00',n:'베슬',book:'hudsonyardsnewyork.com · 12/26 10:00 회차 · 엣지와 묶음표가 있으면 같이',k:'view',q:'Vessel Hudson Yards',w:'Vessel_(structure)',ll:[40.7538,-74.0022],must:true,memo:'개관 직후라 계단 사진이 한산해요. 입장권 온라인 예매',how:{m:'subway',x:'7선 → 34 St-Hudson Yards역 · 약 15분'}}),
    P({t:'11:00',n:'하이라인',k:'park',q:'High Line 30th Street entrance',w:'High_Line',ll:[40.7520,-74.0030],memo:'남쪽으로 산책',how:{m:'walk',x:'도보 3분'}}),
    P({t:'11:45',n:'첼시마켓',k:'food',q:'Chelsea Market',w:'Chelsea_Market',ll:[40.7424,-74.0061],memo:'점심 · Los Tacos No.1 추천',how:{m:'walk',x:'하이라인 따라 도보 20분'}}),
    P({t:'13:00',n:'리틀아일랜드',k:'park',q:'Little Island New York',w:'Little_Island_at_Pier_55',ll:[40.7420,-74.0103],memo:'허드슨강 위 공원 · 무료',how:{m:'walk',x:'도보 5분'}}),
@@ -33,12 +33,12 @@ const DAYS=[
   tip:'서밋은 시간 지정 티켓이라 오전 회차로 예매하세요. 트램에서 노을(16:35)을 보고 바로 닉스 경기장으로 가는 동선이에요. 닉스 vs 네츠 경기 시간은 예매할 때 다시 확인하세요.',
   s:[
    P({...HOTEL,t:'08:45'}),
-   P({t:'09:15',n:'서밋 원 밴더빌트',k:'view',q:'SUMMIT One Vanderbilt',w:'One_Vanderbilt',ll:[40.7531,-73.9787],must:true,memo:'오전 햇빛에 거울방이 가장 밝고 한산해요. 바닥이 거울이라 치마는 피하세요',how:{m:'walk',x:'도보 15분'}}),
+   P({t:'09:15',n:'서밋 원 밴더빌트',book:'summitov.com · 12/27 09:00~09:30 회차',k:'view',q:'SUMMIT One Vanderbilt',w:'One_Vanderbilt',ll:[40.7531,-73.9787],must:true,memo:'오전 햇빛에 거울방이 가장 밝고 한산해요. 바닥이 거울이라 치마는 피하세요',how:{m:'walk',x:'도보 15분'}}),
    P({t:'11:00',n:'자연사박물관',k:'museum',q:'American Museum of Natural History',w:'American_Museum_of_Natural_History',ll:[40.7813,-73.9740],must:true,memo:'공룡 화석관 · 대왕고래 모형. 안에서 점심',how:{m:'taxi',x:'택시 약 20분'}}),
    P({t:'14:00',n:'센트럴파크 베데스다 분수 · 보우브리지',k:'park',q:'Bethesda Fountain Central Park',w:'Bethesda_Terrace_and_Fountain',ll:[40.7740,-73.9708],memo:'박물관 옆 서쪽 입구로 들어가 동쪽으로 가로질러요',how:{m:'walk',x:'공원 가로질러 도보 15분'}}),
    P({t:'14:45',n:'더 몰 · 울먼 링크',k:'park',q:'Wollman Rink Central Park',w:'Wollman_Rink',ll:[40.7680,-73.9740],memo:'가로수길 따라 남쪽으로. 스케이트장 구경',how:{m:'walk',x:'도보 15분 (산책하며)'}}),
    P({t:'15:45',n:'루즈벨트섬 트램',k:'view',q:'Roosevelt Island Tramway Manhattan',w:'Roosevelt_Island_Tramway',ll:[40.7613,-73.9645],must:true,memo:'메트로카드·OMNY로 타는 케이블카. 이스트강 노을. 왕복 약 40분',how:{m:'walk',x:'59가 따라 도보 15분'}}),
-   P({t:'18:00',n:'닉스 vs 네츠 (매디슨스퀘어가든)',k:'ball',q:'Madison Square Garden',w:'Madison_Square_Garden',ll:[40.7505,-73.9934],must:true,memo:'숙소 안 들르고 바로. 뉴욕 두 팀의 라이벌전',how:{m:'taxi',x:'택시·우버 약 20분'}}),
+   P({t:'18:00',n:'닉스 vs 네츠 (매디슨스퀘어가든)',book:'Ticketmaster 또는 msg.com · 12/27 경기 시간 확인',k:'ball',q:'Madison Square Garden',w:'Madison_Square_Garden',ll:[40.7505,-73.9934],must:true,memo:'숙소 안 들르고 바로. 뉴욕 두 팀의 라이벌전',how:{m:'taxi',x:'택시·우버 약 20분'}}),
    P({...HOTEL,t:'21:00',memo:'귀가',how:{m:'walk',x:'도보 15분'}})
  ]},
  {d:'12/28',w:'월',c:'#FCCC0A',t:'#13203A',title:'메트 · 로켓츠 · 엣지 · 다이커하이츠',
@@ -46,8 +46,8 @@ const DAYS=[
   s:[
    P({...HOTEL,t:'09:30'}),
    P({t:'10:00',n:'메트로폴리탄 미술관',k:'museum',q:'The Metropolitan Museum of Art',w:'Metropolitan_Museum_of_Art',ll:[40.7794,-73.9632],must:true,memo:'개관 시간에 맞춰 입장. 하이라이트 위주로, 안에서 점심',how:{m:'taxi',x:'택시 약 15분'}}),
-   P({t:'14:00',n:'로켓츠 크리스마스 스펙태큘러',k:'star',q:'Radio City Music Hall',w:'Radio_City_Music_Hall',ll:[40.7600,-73.9800],must:true,memo:'라디오시티 뮤직홀 · 연말 시즌에만 하는 공연 · 약 90분. 30분 전 입장',how:{m:'taxi',x:'택시 약 15분'}}),
-   P({t:'16:00',n:'엣지 전망대 노을',k:'view',q:'Edge NYC Hudson Yards',w:'30_Hudson_Yards',ll:[40.7537,-74.0011],must:true,memo:'공연 끝나면(15:30쯤) 바로 택시. 일몰 16:35 · 17:15에 출발',how:{m:'taxi',x:'택시·우버 약 15~20분'}}),
+   P({t:'14:00',n:'로켓츠 크리스마스 스펙태큘러',book:'rockettes.com · 12/28 14:00 회차',k:'star',q:'Radio City Music Hall',w:'Radio_City_Music_Hall',ll:[40.7600,-73.9800],must:true,memo:'라디오시티 뮤직홀 · 연말 시즌에만 하는 공연 · 약 90분. 30분 전 입장',how:{m:'taxi',x:'택시 약 15분'}}),
+   P({t:'16:00',n:'엣지 전망대 노을',book:'edgenyc.com · 12/28 16:00 전후 회차',k:'view',q:'Edge NYC Hudson Yards',w:'30_Hudson_Yards',ll:[40.7537,-74.0011],must:true,memo:'공연 끝나면(15:30쯤) 바로 택시. 일몰 16:35 · 17:15에 출발',how:{m:'taxi',x:'택시·우버 약 15~20분'}}),
    P({t:'18:15',n:'다이커하이츠 크리스마스 조명',k:'tree',q:'Dyker Heights Christmas Lights 84th Street Brooklyn',w:'Dyker_Heights,_Brooklyn',ll:[40.6205,-74.0130],must:true,memo:'주택가라 조용히 구경. 저녁은 근처 86가에서. 조명은 12/30까지',how:{m:'taxi',x:'택시·우버 약 50분 (지하철은 R선 약 1시간 10분)'}}),
    P({...HOTEL,t:'20:30',memo:'귀가',how:{m:'taxi',x:'택시·우버 약 50분 (R선 약 1시간)'}})
  ]},
@@ -58,7 +58,7 @@ const DAYS=[
    P({t:'10:30',n:'월스트리트 황소상',k:'pin',q:'Charging Bull New York',w:'Charging_Bull',ll:[40.7056,-74.0134],memo:'아침이라 사진 줄이 짧아요',how:{m:'subway',x:'1선 → Rector St역, 도보 5분 · 약 25분'}}),
    P({t:'11:15',n:'9/11 메모리얼 · 오큘러스',k:'pin',q:'9/11 Memorial & Museum',w:'National_September_11_Memorial_%26_Museum',ll:[40.7115,-74.0134],memo:'점심은 오큘러스나 브룩필드플레이스 푸드홀에서',how:{m:'walk',x:'도보 10분'}}),
    P({t:'13:30',n:'배터리파크 페리 선착장',k:'ferry',q:'Statue City Cruises Battery Park',w:'The_Battery_(Manhattan)',ll:[40.7033,-74.0170],must:true,memo:'14:00 배. 보안검색 때문에 30분 전 도착 · 예약자 이름과 같은 신분증 필수',how:{m:'walk',x:'도보 15분'}}),
-   P({t:'14:15',n:'자유의여신상 페디스털',k:'statue',q:'Statue of Liberty',w:'Statue_of_Liberty',ll:[40.6892,-74.0445],must:true,memo:'받침대 안 전망대까지 올라가요. 큰 가방은 사물함에',noroute:true,how:{m:'ferry',x:'페리 약 15분'}}),
+   P({t:'14:15',n:'자유의여신상 페디스털',book:'statuecitycruises.com · New York (Battery Park) → Pedestal Reserve · 12/29 2:00 PM · $26.30 · 남은 자리 적음',k:'statue',q:'Statue of Liberty',w:'Statue_of_Liberty',ll:[40.6892,-74.0445],must:true,memo:'받침대 안 전망대까지 올라가요. 큰 가방은 사물함에',noroute:true,how:{m:'ferry',x:'페리 약 15분'}}),
    P({t:'16:00',n:'브루클린 브릿지 맨해튼 입구',k:'bridge',q:'Brooklyn Bridge Pedestrian Entrance Manhattan',w:'Brooklyn_Bridge',ll:[40.7123,-74.0040],memo:'15:30쯤 배를 타고 배터리파크로 복귀(엘리스섬은 내리지 않고 통과)',how:{m:'taxi',x:'페리 복귀 후 택시 약 10분'}}),
    P({t:'16:35',n:'🌇 다리 위 노을',k:'sunrise',q:'Brooklyn Bridge',w:'Brooklyn_Bridge',ll:[40.7061,-73.9969],must:true,memo:'걸어서 건너며 노을. 뒤돌아보면 맨해튼 스카이라인',how:{m:'walk',x:'도보 약 30분 (다리 건너기)'}}),
    P({t:'17:05',n:'덤보 워싱턴 스트리트',k:'bridge',q:'Washington Street DUMBO Brooklyn',w:'Dumbo,_Brooklyn',ll:[40.7033,-73.9894],must:true,memo:'맨해튼 다리가 배경인 그 골목',how:{m:'walk',x:'도보 10분'}}),
@@ -91,7 +91,7 @@ const DAYS=[
   tip:'볼드롭 다음 날이라 짧게 자고 나가요. 엠파이어에서 새해 첫 아침을 보고, 바로 옆 한인타운에서 떡국 먹고 숙소에서 푹 자요. 공휴일이라 쉬는 가게가 많아요.',
   s:[
    P({...HOTEL,t:'06:55',memo:'따뜻하게 입고 출발. 공휴일 새벽이라 택시가 편해요'}),
-   P({t:'07:30',n:'🌅 엠파이어스테이트 새해 아침 (얼리 액세스)',k:'sunrise',q:'Empire State Building',w:'Empire_State_Building',ll:[40.7484,-73.9857],must:true,memo:'07:30 얼리 액세스 · 일반 개장 30분 전 입장 · 일출 07:20 직후라 아침 햇살에 물든 맨해튼. 86층 야외 전망대',how:{m:'taxi',x:'택시 약 10분 (도보 20분)'}}),
+   P({t:'07:30',n:'🌅 엠파이어스테이트 새해 아침 (얼리 액세스)',book:'esbnyc.com · 86th Floor Observation Deck · 1/1 7:30 AM Early Access · $69 (102층 추가 시 $107)',k:'sunrise',q:'Empire State Building',w:'Empire_State_Building',ll:[40.7484,-73.9857],must:true,memo:'07:30 얼리 액세스 · 일반 개장 30분 전 입장 · 일출 07:20 직후라 아침 햇살에 물든 맨해튼. 86층 야외 전망대',how:{m:'taxi',x:'택시 약 10분 (도보 20분)'}}),
    P({t:'09:00',n:'한인타운 떡국',k:'food',q:'Koreatown 32nd Street New York',w:'Koreatown,_Manhattan',ll:[40.7478,-73.9864],memo:'새해 첫 끼. 아침부터 여는 24시간 식당 위주로',how:{m:'walk',x:'도보 3분'}}),
    P({...HOTEL,t:'10:00',memo:'낮잠 · 이후 자유 시간',how:{m:'walk',x:'도보 15분'}})
  ]},
@@ -103,7 +103,7 @@ const DAYS=[
    P({t:'12:15',n:'워싱턴스퀘어 공원',k:'park',q:'Washington Square Park',w:'Washington_Square_Park',ll:[40.7308,-73.9973],how:{m:'walk',x:'도보 10분'}}),
    P({t:'13:00',n:'카츠 델리',k:'food',q:"Katz's Delicatessen",w:"Katz's_Delicatessen",ll:[40.7223,-73.9874],must:true,memo:'파스트라미 샌드위치',how:{m:'taxi',x:'택시 10분 또는 도보 20분'}}),
    P({t:'14:15',n:'매그놀리아 베이커리 · 그리니치빌리지',k:'shop',q:'Magnolia Bakery Bleecker Street',w:'Magnolia_Bakery',ll:[40.7359,-74.0050],memo:'카페 · 기념품 쇼핑',how:{m:'taxi',x:'택시 약 15분'}}),
-   P({t:'15:45',n:'노을 헬기 투어',k:'heli',q:'Downtown Manhattan Heliport',w:'Downtown_Manhattan_Heliport',ll:[40.7013,-74.0090],must:true,memo:'다운타운 헬리포트 (Pier 6). 30분 전 도착',how:{m:'taxi',x:'택시 약 15분'}}),
+   P({t:'15:45',n:'노을 헬기 투어',book:'헬기 투어 업체 · 1/2 15:45 노을 회차 · 날씨 취소·환불 규정 확인',k:'heli',q:'Downtown Manhattan Heliport',w:'Downtown_Manhattan_Heliport',ll:[40.7013,-74.0090],must:true,memo:'다운타운 헬리포트 (Pier 6). 30분 전 도착',how:{m:'taxi',x:'택시 약 15분'}}),
    P({...HOTEL,t:'18:00',memo:'짐 찾기 · 근처에서 저녁 · 20:30 출발',how:{m:'subway',x:'R선 Whitehall St역 → 49 St역 · 약 25분'}}),
    P({t:'21:30',n:'JFK 공항',k:'plane',q:'JFK Airport',w:'John_F._Kennedy_International_Airport',ll:[40.6413,-73.7781],nomap:true,memo:'00:30 출발 · 3시간 전 도착 목표',how:{m:'taxi',x:'택시·우버 약 1시간'}})
  ]}
