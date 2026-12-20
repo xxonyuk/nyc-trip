@@ -106,8 +106,8 @@ const DAYS=[
    P({t:'13:30',n:'베스트뉴욕 크루즈 (맨해튼 한 바퀴)',book:'앳홈트립 픽패스 · 자유의 여신상 베스트뉴욕 크루즈 · 바우처를 Pier 83 매표소에서 실물 티켓으로 교환 (연말 조기 매진, 숙소에서 도보 15분이라 아무 날 오전에 미리 교환 추천) · 1/1은 13:30 회차만',k:'ferry',q:'Circle Line Pier 83 Midtown',w:'Circle_Line_Sightseeing_Cruises',ll:[40.7625,-74.0012],must:true,memo:'2시간 30분 · 맨해튼 섬 전체 한 바퀴: 허드슨강 → 자유의 여신상 → 이스트강 다리들 → 할렘강·양키스타디움 → 조지워싱턴 다리 · Circle Line 앱 한국어 오디오 가이드 (이어폰 지참) · 실내 난방석 있음 · 30분 전 도착',how:{m:'walk',x:'도보 15분 (택시 7분)'}}),
    P({...HOTEL,t:'16:15',memo:'휴식 · 자유 저녁',how:{m:'walk',x:'도보 15분'}})
  ]},
- {d:'1/2',w:'토',c:'#6CBE45',t:'#13203A',title:'베슬 · 버질 아블로 전시 · 하이라인 · 첼시 · 출국',
-  tip:'1/3 00:30 출발은 1/2 밤 비행기예요. 아침에 체크아웃하고 짐 맡긴 뒤, 베슬 바로 옆 더 셰드에서 버질 아블로 전시를 보고 하이라인 따라 첼시까지 걸어 내려가요. 오후는 마지막 쇼핑이나 자유 시간.',
+ {d:'1/2',w:'토',c:'#6CBE45',t:'#13203A',title:'베슬 · 버질 아블로 전시 · 하이라인 · 첼시 · 카츠 델리 · 출국',
+  tip:'1/3 00:30 출발은 1/2 밤 비행기예요. 아침에 체크아웃하고 짐 맡긴 뒤, 베슬 바로 옆 더 셰드에서 버질 아블로 전시를 보고 하이라인 따라 첼시까지 걸어 내려가요. 숙소에서 잠깐 쉬고 마지막 저녁은 카츠 델리 파스트라미.',
   s:[
    P({...HOTEL,t:'09:30',memo:'체크아웃 · 짐 맡기기'}),
    P({t:'10:00',n:'베슬',book:'hudsonyardsnewyork.com · 1/2 10:00 회차',k:'view',q:'Vessel Hudson Yards',w:'Vessel_(structure)',ll:[40.7538,-74.0022],must:true,memo:'개관 직후라 계단 사진이 한산해요. 입장권 온라인 예매',how:{m:'subway',x:'7선 → 34 St-Hudson Yards역 · 약 15분'}}),
@@ -115,9 +115,9 @@ const DAYS=[
    P({t:'12:45',n:'하이라인',k:'park',q:'High Line 30th Street entrance',w:'High_Line',ll:[40.7520,-74.0030],memo:'남쪽으로 산책',how:{m:'walk',x:'도보 3분'}}),
    P({t:'13:15',n:'첼시마켓',k:'food',q:'Chelsea Market',w:'Chelsea_Market',ll:[40.7424,-74.0061],memo:'점심 · Los Tacos No.1 추천',how:{m:'walk',x:'하이라인 따라 도보 20분'}}),
    P({t:'14:15',n:'리틀아일랜드',k:'park',q:'Little Island New York',w:'Little_Island_at_Pier_55',ll:[40.7420,-74.0103],memo:'허드슨강 위 공원 · 무료',how:{m:'walk',x:'도보 5분'}}),
-   P({...HOTEL,t:'15:15',memo:'로비에서 휴식 · 이후 자유 시간 (마지막 쇼핑)',how:{m:'taxi',x:'택시·우버 약 15분'}}),
-   P({t:'17:45',n:'마지막 저녁',k:'food',q:'restaurants near Rockefeller Center',ll:[40.7585,-73.9820],memo:'숙소 근처에서',how:{m:'walk',x:'도보 10분'}}),
-   P({...HOTEL,t:'19:30',memo:'짐 찾기 · 20:30 출발',how:{m:'walk',x:'도보 10분'}}),
+   P({...HOTEL,t:'15:15',memo:'로비에서 휴식 · 16:30 출발',how:{m:'taxi',x:'택시·우버 약 15분'}}),
+   P({t:'17:00',n:'카츠 델리 (마지막 저녁)',k:'food',q:"Katz's Delicatessen 205 E Houston St New York",w:"Katz's_Delicatessen",ll:[40.7223,-73.9874],must:true,memo:'파스트라미 온 라이 · 예약 없이 줄 서기 (연휴 주말이라 30분~1시간 대기 가능) · 입구에서 받은 종이 티켓 잃어버리면 벌금 · 카운터 주문 시 커터에게 팁 $2~5 · 샌드위치 양 많음',how:{m:'subway',x:'F선 47-50 Sts-Rockefeller Ctr → 2 Av역 · 약 20분'}}),
+   P({...HOTEL,t:'19:30',memo:'짐 찾기 · 20:30 출발',how:{m:'subway',x:'F선 2 Av → 47-50 Sts-Rockefeller Ctr · 약 25분'}}),
    P({t:'21:30',n:'JFK 공항',k:'plane',q:'JFK Airport',w:'John_F._Kennedy_International_Airport',ll:[40.6413,-73.7781],nomap:true,memo:'00:30 출발 · 3시간 전 도착 목표',how:{m:'taxi',x:'택시·우버 약 1시간'}})
  ]}
 ];
