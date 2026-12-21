@@ -32,10 +32,11 @@ const DAYS=[
    P({...HOTEL,t:'21:00',memo:'귀가',how:{m:'taxi',x:'택시 약 10분 (도보 20분)'}})
  ]},
  {d:'12/27',w:'일',c:'#FF6319',t:'#fff',title:'서밋 · 자연사박물관 · 센트럴파크 · 5번가 · 트램 · 링컨센터',
-  tip:'서밋·자연사박물관 예매 완료. 박물관 옆 쉐이크쉑에서 점심 → 센트럴파크를 가로질러 플라자·애플스토어 → 트램에서 노을(16:35) → 콜럼버스 서클·링컨센터 야경.',
+  tip:'서밋(08:00)·자연사박물관 예매 완료. 서밋 끝나면 그랜드센트럴에서 아침 먹고 박물관으로. 박물관 옆 쉐이크쉑에서 점심 → 센트럴파크를 가로질러 플라자·애플스토어 → 트램에서 노을(16:35) → 콜럼버스 서클·링컨센터 야경.',
   s:[
-   P({...HOTEL,t:'08:45'}),
-   P({t:'09:15',n:'서밋 원 밴더빌트',book:'앳홈트립 예매 · 12/27 입장 시간 바우처에서 확인 (8시? 9시?)',k:'view',q:'SUMMIT One Vanderbilt',w:'One_Vanderbilt',ll:[40.7531,-73.9787],must:true,rsv:true,memo:'✅ 앳홈트립으로 예매 완료 (입장 시간 바우처에서 확인) · 오전 햇빛에 거울방이 가장 밝고 한산해요. 바닥이 거울이라 치마는 피하세요',how:{m:'walk',x:'도보 15분'}}),
+   P({...HOTEL,t:'07:35'}),
+   P({t:'08:00',n:'서밋 원 밴더빌트',book:'앳홈트립 예매 · 12/27 08:00 입장',k:'view',q:'SUMMIT One Vanderbilt',w:'One_Vanderbilt',ll:[40.7531,-73.9787],must:true,rsv:true,memo:'✅ 08:00 입장 예매 완료 (앳홈트립) · 아침 햇빛에 거울방이 가장 밝고 한산해요. 바닥이 거울이라 치마는 피하세요 · 1시간 30분쯤',how:{m:'walk',x:'도보 15분'}}),
+   P({t:'09:45',n:'그랜드센트럴 아침',k:'food',q:'Grand Central Terminal Dining Concourse',w:'Grand_Central_Terminal',ll:[40.7527,-73.9772],memo:'서밋 바로 아래 · 메인 홀 구경하고 지하 푸드코트나 카페에서 아침 · 10:35 출발',how:{m:'walk',x:'도보 2분'}}),
    P({t:'11:00',n:'자연사박물관',k:'museum',q:'American Museum of Natural History',w:'American_Museum_of_Natural_History',ll:[40.7813,-73.9740],must:true,rsv:true,memo:'✅ 예약 완료 · 공룡 화석관 · 대왕고래 모형 · 13:00 출발',how:{m:'taxi',x:'택시 약 20분'}}),
    P({t:'13:05',n:'쉐이크쉑 (어퍼웨스트)',k:'food',q:'Shake Shack Upper West Side 366 Columbus Ave',w:'Shake_Shack',ll:[40.7808,-73.9766],memo:'박물관 바로 옆 · 쉑버거 + 쉐이크',how:{m:'walk',x:'도보 3분'}}),
    P({t:'14:00',n:'센트럴파크 (베데스다 분수 · 더 몰)',k:'park',q:'Bethesda Fountain Central Park',w:'Bethesda_Terrace_and_Fountain',ll:[40.7740,-73.9708],memo:'서쪽 입구로 들어가 베데스다 분수 → 가로수길(더 몰) → 울먼 링크 따라 남쪽으로',how:{m:'walk',x:'공원 가로질러 도보 15분'}}),
@@ -47,17 +48,16 @@ const DAYS=[
    P({t:'18:45',n:'치폴레',k:'food',q:'Chipotle near Lincoln Center New York',w:'Chipotle_Mexican_Grill',ll:[40.7735,-73.9820],memo:'부리또 볼',how:{m:'walk',x:'도보 3분'}}),
    P({...HOTEL,t:'19:45',memo:'귀가',how:{m:'subway',x:'1선 66 St역 → 50 St역 · 약 15분'}})
  ]},
- {d:'12/28',w:'월',c:'#FCCC0A',t:'#13203A',title:'메트 · 로켓츠 · 엣지 · 야경 헬기 · 마리.네 핸드롤',
-  tip:'로켓츠(14:00) · 엣지(16:00 노을) · 헬기(17:45 야경)는 시간 지정이라 미리 예약하세요. 엠파이어는 1/1 아침, MoMA는 12/26으로 옮겼어요.',
+ {d:'12/28',w:'월',c:'#FCCC0A',t:'#13203A',title:'메트 · 로켓츠 · 엣지 · 마리.네 핸드롤 · 브라이언트파크',
+  tip:'로켓츠(14:00) · 엣지(16:00 노을)는 시간 지정이라 미리 예약하세요. 엣지에서 노을과 야경까지 보고 마리.네 핸드롤로 저녁. 엠파이어는 1/1 아침, MoMA는 12/26으로 옮겼어요.',
   s:[
    P({...HOTEL,t:'09:30'}),
    P({t:'10:00',n:'메트로폴리탄 미술관',k:'museum',q:'The Metropolitan Museum of Art',w:'Metropolitan_Museum_of_Art',ll:[40.7794,-73.9632],must:true,memo:'개관 시간에 맞춰 입장. 하이라이트 위주로, 안에서 점심 · 13:30 출발',how:{m:'taxi',x:'택시 약 15분'}}),
    P({t:'14:00',n:'로켓츠 크리스마스 스펙태큘러',book:'rockettes.com · 12/28 14:00 회차',k:'star',q:'Radio City Music Hall',w:'Radio_City_Music_Hall',ll:[40.7600,-73.9800],must:true,memo:'라디오시티 뮤직홀 · 연말 시즌에만 하는 공연 · 약 90분',how:{m:'taxi',x:'택시 약 15분'}}),
-   P({t:'16:00',n:'엣지 전망대 노을',book:'edgenyc.com · 12/28 16:00 전후 회차',k:'view',q:'Edge NYC Hudson Yards',w:'30_Hudson_Yards',ll:[40.7537,-74.0011],must:true,memo:'공연 끝나면(15:30쯤) 바로 택시. 일몰 16:35 · 16:55에 헬리포트로 출발',how:{m:'taxi',x:'택시·우버 약 15~20분'}}),
-   P({t:'17:45',n:'🌃 야경 헬기 투어',book:'헬기 투어 업체 · 다운타운 헬리포트 12/28 17:30~18:00 저녁 회차 (없으면 뉴저지 린든 출발 야간 투어) · 날씨 취소·환불 규정 확인',k:'heli',q:'Downtown Manhattan Heliport',w:'Downtown_Manhattan_Heliport',ll:[40.7013,-74.0090],must:true,memo:'다운타운 헬리포트 (Pier 6). 30분 전 도착 · 해 진 뒤라 불 켜진 스카이라인',how:{m:'taxi',x:'택시 약 20분'}}),
-   P({t:'19:30',n:'마리.네 핸드롤 (Mari.ne Handroll)',book:'Resy · Mari.Ne Handroll · 12/28 7:30 PM · 1인 (12/22 기준 저녁 4:00~8:30 빈자리 많음 · 헬기 시간 바뀌면 7:00/8:00로)',k:'food',q:'Mari.ne Handroll 135 W 41st St New York',ll:[40.7549,-73.9857],must:true,memo:'미쉐린 셰프 심성철의 핸드롤 바 · 1인 $69 세트 (양 많음) · 가리비·연어 핸드롤, 만두 추천 · 카운터석 · 워크인 자리도 몇 개 남겨둠',how:{m:'subway',x:'R선 Whitehall St역 → Times Sq-42 St역, 도보 5분 · 약 30분'}}),
-   P({t:'20:45',n:'브라이언트파크 윈터빌리지',k:'shop',q:'Bryant Park Winter Village',w:'Bryant_Park',ll:[40.7536,-73.9832],memo:'식당 바로 옆 · 크리스마스 마켓 · 아이스링크 구경 (마켓은 보통 21~22시까지)',how:{m:'walk',x:'도보 2분'}}),
-   P({...HOTEL,t:'21:30',memo:'귀가 · 휴식',how:{m:'walk',x:'도보 15분'}})
+   P({t:'16:00',n:'엣지 전망대 노을',book:'edgenyc.com · 12/28 16:00 전후 회차',k:'view',q:'Edge NYC Hudson Yards',w:'30_Hudson_Yards',ll:[40.7537,-74.0011],must:true,memo:'공연 끝나면(15:30쯤) 바로 택시. 일몰 16:35 → 해 지고 불 켜진 야경까지 보고 17:30 출발',how:{m:'taxi',x:'택시·우버 약 15~20분'}}),
+   P({t:'18:00',n:'마리.네 핸드롤 (Mari.ne Handroll)',book:'Resy · Mari.Ne Handroll · 12/28 6:00 PM · 1인 (12/22 기준 저녁 4:00~8:30 빈자리 많음)',k:'food',q:'Mari.ne Handroll 135 W 41st St New York',ll:[40.7549,-73.9857],must:true,memo:'미쉐린 셰프 심성철의 핸드롤 바 · 1인 $69 세트 (양 많음) · 가리비·연어 핸드롤, 만두 추천 · 카운터석 · 워크인 자리도 몇 개 남겨둠',how:{m:'subway',x:'7선 34 St-Hudson Yards역 → Times Sq-42 St역, 도보 5분 · 약 20분'}}),
+   P({t:'19:15',n:'브라이언트파크 윈터빌리지',k:'shop',q:'Bryant Park Winter Village',w:'Bryant_Park',ll:[40.7536,-73.9832],memo:'식당 바로 옆 · 크리스마스 마켓 · 아이스링크 구경',how:{m:'walk',x:'도보 2분'}}),
+   P({...HOTEL,t:'20:00',memo:'귀가 · 휴식',how:{m:'walk',x:'도보 15분'}})
  ]},
  {d:'12/29',w:'화',c:'#00933C',t:'#fff',title:'다운타운 · 자유의여신상 · 브루클린 브릿지 · 덤보 · 페리 · 피터루거',
   tip:'자유의여신상 페디스털은 12:00 배 예약이 필요해요(남은 자리 적음, 신분증 지참). 크라운은 여행 기간 내내 매진이에요. 섬에서 돌아와 9/11 메모리얼·오큘러스에서 늦은 점심. 그다음 브루클린 브릿지를 걸어서 건너며 노을(16:35)을 보고, 덤보에서 NYC 페리를 타고 강 위 야경을 보며 피터루거로 가요. 엘리스섬은 시간이 안 돼서 뺐어요.',
