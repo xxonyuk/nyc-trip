@@ -4,20 +4,17 @@
 const HOTEL={n:'숙소 JGSTAY',k:'hotel',q:'JGSTAY Times Square 765 8th Ave New York',ll:[40.7600,-73.9877],hotel:true};
 const P=(o)=>o;
 const DAYS=[
- {d:'12/25',w:'금',c:'#EE352E',t:'#fff',title:'도착 · 크리스마스 미드타운',
-  tip:'크리스마스 당일이라 쉬는 식당이 많아요. 점심 장소는 영업 여부를 먼저 확인하세요.',
+ {d:'12/25',w:'금',c:'#EE352E',t:'#fff',title:'도착 · 크리스마스 밤 산책',
+  tip:'17:40 도착이라 입국심사·이동하면 숙소는 20시쯤이에요. 짐만 풀고 숙소 앞 동네 산책: 타임스퀘어 → 록펠러 트리. 크리스마스 밤이라 문 닫은 식당이 많으니 저녁은 할랄 카트·피자·24시간 다이너처럼 여는 곳으로. 피곤하면 트리는 다음 날(탑오브더락 가는 길)에 봐도 돼요.',
   s:[
-   P({t:'10:00',n:'JFK 공항 도착',k:'plane',q:'JFK Airport',w:'John_F._Kennedy_International_Airport',ll:[40.6413,-73.7781],nomap:true,memo:'입국심사 1~2시간 예상'}),
-   P({...HOTEL,t:'13:00',memo:'짐 맡기고 근처에서 점심. 엘리베이터 없는 건물이라 큰 짐은 프런트에',how:{m:'taxi',x:'택시·우버 약 50분~1시간'}}),
-   P({t:'14:00',n:'세인트패트릭 성당 · 5번가',k:'pin',q:"St. Patrick's Cathedral New York",w:"St._Patrick's_Cathedral_(Manhattan)",ll:[40.7585,-73.9760],memo:'5번가 쇼윈도 구경',how:{m:'walk',x:'도보 12분'}}),
-   P({...HOTEL,t:'16:00',memo:'체크인 후 휴식 (시차 적응)',how:{m:'walk',x:'도보 12분'}}),
-   P({t:'17:30',n:'록펠러센터 트리 · 삭스 라이트쇼',k:'tree',q:'Rockefeller Center Christmas Tree',w:'Rockefeller_Center_Christmas_Tree',ll:[40.7587,-73.9787],must:true,memo:'트리 야경과 맞은편 삭스 백화점 외벽 조명쇼',how:{m:'walk',x:'도보 10분'}}),
-   P({t:'18:30',n:'브라이언트파크 윈터빌리지',k:'shop',q:'Bryant Park Winter Village',w:'Bryant_Park',ll:[40.7536,-73.9832],memo:'크리스마스 마켓 · 무료 아이스링크',how:{m:'walk',x:'도보 8분'}}),
-   P({t:'19:30',n:'타임스퀘어 야경',k:'star',q:'Times Square New York',w:'Times_Square',ll:[40.7580,-73.9855],how:{m:'walk',x:'도보 5분'}}),
-   P({...HOTEL,t:'20:30',memo:'귀가',how:{m:'walk',x:'도보 5분'}})
+   P({t:'17:40',n:'JFK 공항 도착',k:'plane',q:'JFK Airport',w:'John_F._Kennedy_International_Airport',ll:[40.6413,-73.7781],nomap:true,memo:'입국심사 1~2시간 예상 · 크리스마스 저녁이라 택시 줄 확인'}),
+   P({...HOTEL,t:'20:00',memo:'체크인 · 짐 풀기. 엘리베이터 없는 건물이라 큰 짐은 프런트에',how:{m:'taxi',x:'택시·우버 약 50분~1시간'}}),
+   P({t:'20:30',n:'타임스퀘어 야경 · 간단한 저녁',k:'star',q:'Times Square New York',w:'Times_Square',ll:[40.7580,-73.9855],memo:'크리스마스 밤 타임스퀘어 · 할랄 카트나 조각 피자로 저녁',how:{m:'walk',x:'도보 5분'}}),
+   P({t:'21:15',n:'록펠러센터 트리 · 삭스 라이트쇼',k:'tree',q:'Rockefeller Center Christmas Tree',w:'Rockefeller_Center_Christmas_Tree',ll:[40.7587,-73.9787],must:true,memo:'크리스마스 당일은 트리가 하루 종일 점등 · 맞은편 삭스 백화점 외벽 조명쇼',how:{m:'walk',x:'도보 10분'}}),
+   P({...HOTEL,t:'22:00',memo:'귀가 · 바로 취침 (시차 적응)',how:{m:'walk',x:'도보 12분'}})
  ]},
- {d:'12/26',w:'토',c:'#0039A6',t:'#fff',title:'5번가 · MoMA · 세인트패트릭 · 탑오브더락 · 타임스퀘어 · 한인타운',
-  tip:'하루 종일 미드타운을 걸어 다니는 날이에요. 5번가 북쪽(플라자 앞)에서 시작해 남쪽으로 내려오고, 탑오브더락 16:00 노을 뒤 타임스퀘어 → 한인타운으로 마무리. MoMA는 10:30 개관.',
+ {d:'12/26',w:'토',c:'#0039A6',t:'#fff',title:'5번가 · MoMA · 탑오브더락 · 타임스퀘어 · 마리.네 핸드롤 · 한인타운',
+  tip:'하루 종일 미드타운을 걸어 다니는 날이에요. 5번가 북쪽(플라자 앞)에서 시작해 남쪽으로 내려오고, 탑오브더락 16:00 노을 뒤 타임스퀘어 → 마리.네 핸드롤 저녁 → 브라이언트파크 → 한인타운으로 마무리. MoMA는 10:30 개관.',
   s:[
    P({...HOTEL,t:'09:00'}),
    P({t:'09:15',n:'5번가 카페',k:'food',q:'cafe Fifth Avenue 57th Street New York',w:'Fifth_Avenue',ll:[40.7638,-73.9738],memo:'커피 한 잔 하며 5번가 명품관 크리스마스 쇼윈도 구경',how:{m:'walk',x:'도보 15분'}}),
@@ -29,9 +26,10 @@ const DAYS=[
    P({...HOTEL,t:'14:30',memo:'휴식. 15:45에 출발',how:{m:'walk',x:'도보 10분'}}),
    P({t:'16:00',n:'탑오브더락',k:'view',q:'Top of the Rock Observation Deck',w:'30_Rockefeller_Plaza',ll:[40.7593,-73.9794],must:true,rsv:true,memo:'✅ 16:00 예약. 일몰 16:35라 낮·노을·야경을 다 봐요. 엠파이어가 정면',how:{m:'walk',x:'도보 10분'}}),
    P({t:'17:45',n:'타임스퀘어 위싱 월',k:'star',q:'Times Square Wishing Wall',w:'Times_Square',ll:[40.7580,-73.9855],memo:'새해 소원을 종이에 적어 붙이면 12/31 볼드롭 꽃가루로 뿌려져요 · 연말 한정',how:{m:'walk',x:'도보 10분'}}),
-   P({t:'18:30',n:'수제버거',k:'food',q:'burger near Times Square New York',ll:[40.7600,-73.9870],memo:'타임스퀘어·헬스키친 쪽 수제버거집',how:{m:'walk',x:'도보 5분'}}),
-   P({t:'19:45',n:'한인타운',k:'food',q:'Koreatown 32nd Street New York',w:'Koreatown,_Manhattan',ll:[40.7478,-73.9864],memo:'32가 한인타운 산책 · 디저트·야식 · 한인 마트 구경',how:{m:'subway',x:'N·Q·R·W선 → 34 St-Herald Sq역 · 약 10분 (도보 20분)'}}),
-   P({...HOTEL,t:'21:00',memo:'귀가',how:{m:'taxi',x:'택시 약 10분 (도보 20분)'}})
+   P({t:'18:30',n:'마리.네 핸드롤 (Mari.ne Handroll)',book:'Resy · Mari.Ne Handroll · 12/26 6:30 PM · 1인 (12/26 저녁 4:00~8:30 전부 빈자리 있었음)',k:'food',q:'Mari.ne Handroll 135 W 41st St New York',ll:[40.7549,-73.9857],must:true,memo:'미쉐린 셰프 심성철의 핸드롤 바 · 1인 $69 세트 (양 많음) · 가리비·연어 핸드롤, 만두 추천 · 카운터석 · 워크인 자리도 몇 개 남겨둠',how:{m:'walk',x:'도보 7분'}}),
+   P({t:'19:30',n:'브라이언트파크 윈터빌리지',k:'shop',q:'Bryant Park Winter Village',w:'Bryant_Park',ll:[40.7536,-73.9832],memo:'식당 바로 옆 · 크리스마스 마켓 · 아이스링크 구경',how:{m:'walk',x:'도보 2분'}}),
+   P({t:'20:15',n:'한인타운',k:'food',q:'Koreatown 32nd Street New York',w:'Koreatown,_Manhattan',ll:[40.7478,-73.9864],memo:'32가 한인타운 산책 · 디저트 · 한인 마트 구경',how:{m:'walk',x:'도보 12분'}}),
+   P({...HOTEL,t:'21:15',memo:'귀가',how:{m:'taxi',x:'택시 약 10분 (도보 20분)'}})
  ]},
  {d:'12/27',w:'일',c:'#FF6319',t:'#fff',title:'서밋 · 자연사박물관 · 센트럴파크 · 5번가 · 트램 · 링컨센터',
   tip:'서밋·자연사박물관 예매 완료. 박물관 옆 쉐이크쉑에서 점심 → 센트럴파크를 가로질러 플라자·애플스토어 → 트램에서 노을(16:35) → 콜럼버스 서클·링컨센터 야경.',
@@ -76,14 +74,14 @@ const DAYS=[
    P({t:'18:15',n:'피터루거 스테이크하우스',k:'food',q:'Peter Luger Steak House Brooklyn',w:'Peter_Luger_Steak_House',ll:[40.7099,-73.9623],must:true,rsv:true,memo:'✅ 18:15 예약. 혼자면 싱글 스테이크 + 사이드 1개',how:{m:'ferry',x:'페리 10분 → 사우스 윌리엄스버그 하선, 도보 약 10분'}}),
    P({...HOTEL,t:'20:30',memo:'귀가',how:{m:'taxi',x:'택시·우버 약 30분'}})
  ]},
- {d:'12/30',w:'수',c:'#B933AD',t:'#fff',title:'그랜드센트럴 · 도서관 · 소호 쇼핑 · 오얏뜨',
+ {d:'12/30',w:'수',c:'#B933AD',t:'#fff',title:'그랜드센트럴 · 도서관 · 갤러거스 · 소호 쇼핑 · 오얏뜨',
   tip:'오얏뜨가 21:00 예약이라 저녁이 늦어요. 소호에서 쇼핑하고 숙소에서 잠깐 쉬었다가 가세요. 출발 전에 가볍게 간식을 드세요. 내일 볼드롭이 있으니 다음 날 오전은 늦잠으로 비워 두세요.',
   s:[
    P({...HOTEL,t:'10:15'}),
    P({t:'10:45',n:'그랜드센트럴 터미널',k:'pin',q:'Grand Central Terminal',w:'Grand_Central_Terminal',ll:[40.7527,-73.9772],memo:'메인 홀 천장 별자리 · 지하 푸드코트',how:{m:'walk',x:'도보 15분'}}),
    P({t:'11:15',n:'뉴욕공공도서관',k:'museum',q:'New York Public Library Stephen A. Schwarzman Building',w:'Stephen_A._Schwarzman_Building',ll:[40.7532,-73.9822],memo:'로즈 열람실',how:{m:'walk',x:'도보 6분'}}),
-   P({t:'12:15',n:'할랄가이즈',k:'food',q:'The Halal Guys 53rd and 6th',w:'The_Halal_Guys',ll:[40.7618,-73.9790],memo:'치킨 오버 라이스',how:{m:'walk',x:'6번가 따라 도보 12분'}}),
-   P({t:'13:30',n:'소호 쇼핑 · 슈프림',k:'shop',q:'Supreme 190 Bowery New York',ll:[40.7215,-73.9935],memo:'슈프림(190 Bowery) + 소호 매장들. 여유 있게 천천히 · 연말 영업시간 미리 확인 · 17:30쯤 마무리',how:{m:'subway',x:'5 Av/53 St역 E선 → Spring St역 · 약 20분'}}),
+   P({t:'12:15',n:'갤러거스 스테이크하우스 (점심)',book:'Gallaghers 공식 사이트·OpenTable · 12/30 12:15 · 1인',k:'food',q:'Gallaghers Steakhouse 228 W 52nd St New York',w:'Gallagher%27s_Steakhouse',ll:[40.7631,-73.9840],must:true,memo:'1927년부터 이어온 스테이크하우스 · 창가 숙성고 고기 구경 · 11:45 오픈 · 밤에 오얏뜨 코스라 적당히 · 13:30 출발',how:{m:'walk',x:'도보 약 15분'}}),
+   P({t:'14:00',n:'소호 쇼핑 · 슈프림',k:'shop',q:'Supreme 190 Bowery New York',ll:[40.7215,-73.9935],memo:'스투시(50 Prince) → 매드해피(멀베리) → 슈프림(190 Bowery) 순서 추천 · 연말 영업시간 미리 확인 · 17:30쯤 마무리',how:{m:'subway',x:'49 St역 N·R·W선 → Prince St역 · 약 20분'}}),
    P({...HOTEL,t:'18:00',memo:'쇼핑백 두고 휴식 · 20:40 출발',how:{m:'taxi',x:'택시·우버 약 25분'}}),
    P({t:'21:00',n:'오얏뜨 (Oyatte)',k:'food',q:'Oyatte 125 E 39th St New York',ll:[40.7496,-73.9776],must:true,rsv:true,memo:'✅ 21:00 예약 (1인). 이하성 셰프 테이스팅 코스 + 와인 페어링. 예약금 결제 완료',how:{m:'taxi',x:'택시 약 15분'}}),
    P({...HOTEL,t:'23:30',memo:'귀가',how:{m:'taxi',x:'택시 약 15분'}})
