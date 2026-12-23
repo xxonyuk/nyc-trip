@@ -77,15 +77,14 @@ const DAYS=[
    P({t:'18:15',n:'피터루거 스테이크하우스',k:'food',q:'Peter Luger Steak House Brooklyn',w:'Peter_Luger_Steak_House',ll:[40.7099,-73.9623],must:true,rsv:true,memo:'✅ 18:15 예약. 혼자면 싱글 스테이크 + 사이드 1개',how:{m:'ferry',x:'페리 10분 → 사우스 윌리엄스버그 하선, 도보 약 10분'}}),
    P({...HOTEL,t:'20:30',memo:'귀가',how:{m:'taxi',x:'택시·우버 약 30분'}})
  ]},
- {d:'12/30',w:'수',c:'#B933AD',t:'#fff',title:'옥동식 · 그랜드센트럴 · 도서관 · 소호 쇼핑 · 오얏뜨',
-  tip:'옥동식은 선착순이라 오픈 전에 가서 줄 서요. 줄이 길면 그랜드센트럴(12/27에 이미 봄)을 건너뛰세요. 오얏뜨가 21:00 예약이라 저녁이 늦어요. 소호에서 쇼핑하고 숙소에서 잠깐 쉬었다가 가세요. 출발 전에 가볍게 간식을 드세요. 내일 볼드롭이 있으니 다음 날 오전은 늦잠으로 비워 두세요.',
+ {d:'12/30',w:'수',c:'#B933AD',t:'#fff',title:'도서관 · 옥동식 · 소호 쇼핑 · 오얏뜨',
+  tip:'옥동식은 선착순이라 오픈 전에 가서 줄 서요. 줄이 짧으면 소호에 12시쯤 도착해요. 쇼핑 뒤에는 숙소에서 푹 쉬고 21:00 오얏뜨로. 저녁이 늦으니 출발 전에 가볍게 간식을 드세요. 내일 볼드롭이 있으니 다음 날 오전은 늦잠으로 비워 두세요.',
   s:[
-   P({...HOTEL,t:'10:15'}),
-   P({t:'10:40',n:'옥동식 (돼지곰탕)',k:'food',q:'Okdongsik 13 E 30th St New York',ll:[40.7456,-73.9862],must:true,memo:'곰탕은 예약 없이 선착순 · 10석 남짓이라 11:00 오픈 20분 전 도착 · 돼지곰탕 + 김치만두 · 연말 영업 확인 929-237-8164',how:{m:'subway',x:'49 St역 R·W선 → 28 St역, 도보 5분 · 약 20분'}}),
-   P({t:'12:00',n:'그랜드센트럴 터미널',k:'pin',q:'Grand Central Terminal',w:'Grand_Central_Terminal',ll:[40.7527,-73.9772],memo:'메인 홀 천장 별자리 · 시간 없으면 생략',how:{m:'walk',x:'도보 약 18분'}}),
-   P({t:'12:30',n:'뉴욕공공도서관',k:'museum',q:'New York Public Library Stephen A. Schwarzman Building',w:'Stephen_A._Schwarzman_Building',ll:[40.7532,-73.9822],memo:'로즈 열람실 · 13:05 출발',how:{m:'walk',x:'도보 6분'}}),
-   P({t:'13:30',n:'소호 쇼핑 · 슈프림',k:'shop',q:'Supreme 190 Bowery New York',ll:[40.7215,-73.9935],memo:'스투시(50 Prince) → 매드해피(멀베리) → 슈프림(190 Bowery) 순서 추천 · 연말 영업시간 미리 확인 · 17:30쯤 마무리',how:{m:'subway',x:'42 St-Bryant Pk역 F선 → Broadway-Lafayette St역 · 약 20분'}}),
-   P({...HOTEL,t:'18:00',memo:'쇼핑백 두고 휴식 · 20:40 출발',how:{m:'taxi',x:'택시·우버 약 25분'}}),
+   P({...HOTEL,t:'09:40'}),
+   P({t:'10:00',n:'뉴욕공공도서관',k:'museum',q:'New York Public Library Stephen A. Schwarzman Building',w:'Stephen_A._Schwarzman_Building',ll:[40.7532,-73.9822],memo:'10시 개관에 맞춰 로즈 열람실 · 10:25 출발 · 연말 개관 시간 확인',how:{m:'walk',x:'도보 약 18분'}}),
+   P({t:'10:45',n:'옥동식 (돼지곰탕)',k:'food',q:'Okdongsik 13 E 30th St New York',ll:[40.7456,-73.9862],must:true,memo:'곰탕은 예약 없이 선착순 · 10석 남짓이라 11:00 오픈 15분 전 도착 · 돼지곰탕 + 김치만두 · 연말 영업 확인 929-237-8164',how:{m:'walk',x:'5번가 따라 도보 약 15분'}}),
+   P({t:'12:15',n:'소호 쇼핑 · 슈프림',k:'shop',q:'Supreme 190 Bowery New York',ll:[40.7215,-73.9935],memo:'스투시(50 Prince) → 매드해피(멀베리) → 슈프림(190 Bowery) 순서 추천 · 연말 영업시간 미리 확인 · 매드해피는 18시, 나머지는 19시쯤 닫음 · 16:30쯤 마무리 (더 보고 싶으면 17:30까지)',how:{m:'subway',x:'28 St역 R·W선 → Prince St역 · 약 15분'}}),
+   P({...HOTEL,t:'17:00',memo:'쇼핑백 두고 휴식 · 20:40 출발',how:{m:'taxi',x:'택시·우버 약 25분'}}),
    P({t:'21:00',n:'오얏뜨 (Oyatte)',k:'food',q:'Oyatte 125 E 39th St New York',ll:[40.7496,-73.9776],must:true,rsv:true,memo:'✅ 21:00 예약 (1인). 이하성 셰프 테이스팅 코스 + 와인 페어링. 예약금 결제 완료',how:{m:'taxi',x:'택시 약 15분'}}),
    P({...HOTEL,t:'23:30',memo:'귀가',how:{m:'taxi',x:'택시 약 15분'}})
  ]},
@@ -114,7 +113,7 @@ const DAYS=[
   s:[
    P({...HOTEL,t:'09:30',memo:'체크아웃 · 짐 맡기기'}),
    P({t:'10:00',n:'베슬',book:'hudsonyardsnewyork.com · 1/2 10:00 회차',k:'view',q:'Vessel Hudson Yards',w:'Vessel_(structure)',ll:[40.7538,-74.0022],must:true,memo:'개관 직후라 계단 사진이 한산해요. 입장권 온라인 예매',how:{m:'subway',x:'7선 → 34 St-Hudson Yards역 · 약 15분'}}),
-   P({t:'11:00',n:'버질 아블로: The Codes (더 셰드)',book:'theshed.org · 1/2 11:00 시간 지정 티켓 · 일반 $25 (VIP $85) · 연휴 운영시간 확인',k:'museum',q:'The Shed 545 W 30th St New York',w:'The_Shed_(Hudson_Yards)',ll:[40.7533,-74.0026],must:true,memo:'버질 아블로 회고전 · 파리 오피스 재현 · 작업 파일 보는 미디어랩 · 무료 커스터마이징 티셔츠·포스터 (줄 김) · 1/18까지, 토 11~20시 · 개관 시간 입장 추천',how:{m:'walk',x:'도보 2분'}}),
+   P({t:'11:00',n:'버질 아블로: The Codes (더 셰드)',book:'theshed.org/program/602-virgil-abloh-the-codes · 1/2 (토) 11:00 시간 지정 티켓 · 일반 $25 + 수수료 최대 $9 (VIP $85) · 학생은 학생증 있으면 무료 (예약은 필요)',k:'museum',q:'The Shed 545 W 30th St New York',w:'The_Shed_(Hudson_Yards)',ll:[40.7533,-74.0026],must:true,memo:'버질 아블로 회고전 · 파리 오피스 재현 · 작업 파일 보는 미디어랩 · 무료 커스터마이징 티셔츠·포스터 (줄 김) · 1/18까지, 토 11~20시 · 개관 시간 입장 추천',how:{m:'walk',x:'도보 2분'}}),
    P({t:'12:45',n:'하이라인',k:'park',q:'High Line 30th Street entrance',w:'High_Line',ll:[40.7520,-74.0030],memo:'남쪽으로 산책',how:{m:'walk',x:'도보 3분'}}),
    P({t:'13:15',n:'첼시마켓',k:'food',q:'Chelsea Market',w:'Chelsea_Market',ll:[40.7424,-74.0061],memo:'점심 · Los Tacos No.1 추천',how:{m:'walk',x:'하이라인 따라 도보 20분'}}),
    P({t:'14:15',n:'리틀아일랜드',k:'park',q:'Little Island New York',w:'Little_Island_at_Pier_55',ll:[40.7420,-74.0103],memo:'허드슨강 위 공원 · 무료',how:{m:'walk',x:'도보 5분'}}),
