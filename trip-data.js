@@ -4,14 +4,15 @@
 const HOTEL={n:'숙소 JGSTAY',k:'hotel',q:'JGSTAY Times Square 765 8th Ave New York',ll:[40.7600,-73.9877],hotel:true};
 const P=(o)=>o;
 const DAYS=[
- {d:'12/25',w:'금',c:'#EE352E',t:'#fff',title:'도착 · 크리스마스 밤 산책',
-  tip:'17:40 도착이라 입국심사·이동하면 숙소는 20시쯤이에요. 짐만 풀고 숙소 앞 동네 산책: 타임스퀘어 → 록펠러 트리. 크리스마스 밤이라 문 닫은 식당이 많으니 저녁은 할랄 카트·피자·24시간 다이너처럼 여는 곳으로. 피곤하면 트리는 다음 날(탑오브더락 가는 길)에 봐도 돼요.',
+ {d:'12/25',w:'금',c:'#EE352E',t:'#fff',title:'도착 · 북창동순두부 · 크리스마스 밤 산책',
+  tip:'17:40 도착이라 입국심사·이동하면 숙소는 20시쯤이에요. 짐만 풀고 한인타운에서 순두부로 저녁 → 록펠러 트리 → 타임스퀘어 걸어서 귀가. 크리스마스라 북창동이 여는지 미리 전화로 확인(212-967-1900), 닫았으면 타임스퀘어에서 할랄 카트나 조각 피자. 피곤하면 트리는 다음 날(탑오브더락 가는 길)에 봐도 돼요.',
   s:[
    P({t:'17:40',n:'JFK 공항 도착',k:'plane',q:'JFK Airport',w:'John_F._Kennedy_International_Airport',ll:[40.6413,-73.7781],nomap:true,memo:'입국심사 1~2시간 예상 · 크리스마스 저녁이라 택시 줄 확인'}),
    P({...HOTEL,t:'20:00',memo:'체크인 · 짐 풀기. 엘리베이터 없는 건물이라 큰 짐은 프런트에',how:{m:'taxi',x:'택시·우버 약 50분~1시간'}}),
-   P({t:'20:30',n:'타임스퀘어 야경 · 간단한 저녁',k:'star',q:'Times Square New York',w:'Times_Square',ll:[40.7580,-73.9855],memo:'크리스마스 밤 타임스퀘어 · 할랄 카트나 조각 피자로 저녁',how:{m:'walk',x:'도보 5분'}}),
-   P({t:'21:15',n:'록펠러센터 트리 · 삭스 라이트쇼',k:'tree',q:'Rockefeller Center Christmas Tree',w:'Rockefeller_Center_Christmas_Tree',ll:[40.7587,-73.9787],must:true,memo:'크리스마스 당일은 트리가 하루 종일 점등 · 맞은편 삭스 백화점 외벽 조명쇼',how:{m:'walk',x:'도보 10분'}}),
-   P({...HOTEL,t:'22:00',memo:'귀가 · 바로 취침 (시차 적응)',how:{m:'walk',x:'도보 12분'}})
+   P({t:'20:45',n:'북창동순두부 (BCD Tofu House)',k:'food',q:'BCD Tofu House 5 W 32nd St New York',ll:[40.7475,-73.9861],must:true,memo:'순두부찌개 + 돌솥밥 · 예약 없이 줄 서기 · 금요일은 새벽 5시까지 (주문 4시 마감) · 크리스마스 영업은 전화 확인 212-967-1900',how:{m:'taxi',x:'택시 약 10분'}}),
+   P({t:'22:00',n:'록펠러센터 트리 · 삭스 라이트쇼',k:'tree',q:'Rockefeller Center Christmas Tree',w:'Rockefeller_Center_Christmas_Tree',ll:[40.7587,-73.9787],must:true,memo:'트리 야경과 맞은편 삭스 백화점 외벽 조명쇼 · 점등·쇼 시간은 당일 확인',how:{m:'subway',x:'34 St-Herald Sq역 → 47-50 Sts-Rockefeller Ctr역 · 약 15분'}}),
+   P({t:'22:30',n:'타임스퀘어 야경',k:'star',q:'Times Square New York',w:'Times_Square',ll:[40.7580,-73.9855],memo:'숙소 가는 길에 한 바퀴',how:{m:'walk',x:'도보 10분'}}),
+   P({...HOTEL,t:'22:50',memo:'귀가 · 바로 취침 (시차 적응)',how:{m:'walk',x:'도보 5분'}})
  ]},
  {d:'12/26',w:'토',c:'#0039A6',t:'#fff',title:'5번가 · MoMA · 갤러거스 · 세인트패트릭 · 탑오브더락 · 타임스퀘어 · 한인타운',
   tip:'하루 종일 미드타운을 걸어 다니는 날이에요. 5번가 북쪽(플라자 앞)에서 시작해 남쪽으로 내려오고, MoMA 뒤 갤러거스에서 점심, 탑오브더락 16:00 노을 뒤 타임스퀘어 → 한인타운으로 마무리. MoMA는 10:30 개관.',
@@ -60,12 +61,12 @@ const DAYS=[
    P({...HOTEL,t:'20:00',memo:'귀가 · 휴식',how:{m:'walk',x:'도보 15분'}})
  ]},
  {d:'12/29',w:'화',c:'#00933C',t:'#fff',title:'다운타운 · 자유의여신상 · 브루클린 브릿지 · 덤보 · 페리 · 피터루거',
-  tip:'자유의여신상 페디스털은 12:00 배 예약이 필요해요(남은 자리 적음, 신분증 지참). 크라운은 여행 기간 내내 매진이에요. 섬에서 돌아와 9/11 메모리얼·오큘러스에서 늦은 점심. 그다음 브루클린 브릿지를 걸어서 건너며 노을(16:35)을 보고, 덤보에서 NYC 페리를 타고 강 위 야경을 보며 피터루거로 가요. 엘리스섬은 시간이 안 돼서 뺐어요.',
+  tip:'자유의여신상 페디스털은 12:00 배로 예약했어요(신분증 지참). 크라운은 여행 기간 내내 매진이에요. 섬에서 돌아와 9/11 메모리얼·오큘러스에서 늦은 점심. 그다음 브루클린 브릿지를 걸어서 건너며 노을(16:35)을 보고, 덤보에서 NYC 페리를 타고 강 위 야경을 보며 피터루거로 가요. 엘리스섬은 시간이 안 돼서 뺐어요.',
   s:[
    P({...HOTEL,t:'10:20',memo:'아침 든든히 먹고 출발 (점심이 14시 넘어서) · 50 St역에서 1선 탑승'}),
    P({t:'10:50',n:'월스트리트 황소상',k:'pin',q:'Charging Bull New York',w:'Charging_Bull',ll:[40.7056,-74.0134],memo:'사진만 찍고 바로 배터리파크로',how:{m:'subway',x:'1선 → Rector St역, 도보 5분 · 약 25분'}}),
    P({t:'11:20',n:'배터리파크 페리 선착장',k:'ferry',q:'Statue City Cruises Battery Park',w:'The_Battery_(Manhattan)',ll:[40.7033,-74.0170],must:true,memo:'12:00 배. 보안검색 때문에 30~40분 전 도착 · 예약자 이름과 같은 신분증 필수',how:{m:'walk',x:'도보 5분'}}),
-   P({t:'12:15',n:'자유의여신상 페디스털',book:'statuecitycruises.com · New York (Battery Park) → Pedestal Reserve · 12/29 12:00 PM · 남은 자리 적음',k:'statue',q:'Statue of Liberty',w:'Statue_of_Liberty',ll:[40.6892,-74.0445],must:true,rsv:true,memo:'✅ 12:00 배 예약 완료 · 받침대 안 전망대까지 올라가요. 큰 가방은 사물함에 · 배고프면 섬 안 카페에서 간단히',noroute:true,how:{m:'ferry',x:'페리 약 15분'}}),
+   P({t:'12:15',n:'자유의여신상 페디스털',book:'statuecitycruises.com · New York (Battery Park) → Pedestal Reserve · 12/29 12:00 PM',k:'statue',q:'Statue of Liberty',w:'Statue_of_Liberty',ll:[40.6892,-74.0445],must:true,rsv:true,memo:'✅ 12:00 배 예약 완료 · 받침대 안 전망대까지 올라가요. 큰 가방은 사물함에 · 배고프면 섬 안 카페에서 간단히',noroute:true,how:{m:'ferry',x:'페리 약 15분'}}),
    P({t:'14:00',n:'배터리파크 복귀',k:'ferry',q:'Statue City Cruises Battery Park',w:'The_Battery_(Manhattan)',ll:[40.7033,-74.0170],memo:'13:45쯤 배 탑승 (엘리스섬은 내리지 않고 통과)',noroute:true,how:{m:'ferry',x:'페리 약 15분'}}),
    P({t:'14:20',n:'9/11 메모리얼 · 오큘러스',k:'pin',q:'9/11 Memorial & Museum',w:'National_September_11_Memorial_%26_Museum',ll:[40.7115,-74.0134],memo:'늦은 점심은 오큘러스나 브룩필드플레이스 푸드홀에서 · 15:45 출발',how:{m:'walk',x:'도보 15분'}}),
    P({t:'16:00',n:'브루클린 브릿지 맨해튼 입구',k:'bridge',q:'Brooklyn Bridge Pedestrian Entrance Manhattan',w:'Brooklyn_Bridge',ll:[40.7123,-74.0040],memo:'다리 위에서 노을을 보려면 16:15 전에는 건너기 시작',how:{m:'walk',x:'도보 12분'}}),
@@ -76,14 +77,14 @@ const DAYS=[
    P({t:'18:15',n:'피터루거 스테이크하우스',k:'food',q:'Peter Luger Steak House Brooklyn',w:'Peter_Luger_Steak_House',ll:[40.7099,-73.9623],must:true,rsv:true,memo:'✅ 18:15 예약. 혼자면 싱글 스테이크 + 사이드 1개',how:{m:'ferry',x:'페리 10분 → 사우스 윌리엄스버그 하선, 도보 약 10분'}}),
    P({...HOTEL,t:'20:30',memo:'귀가',how:{m:'taxi',x:'택시·우버 약 30분'}})
  ]},
- {d:'12/30',w:'수',c:'#B933AD',t:'#fff',title:'그랜드센트럴 · 도서관 · 소호 쇼핑 · 오얏뜨',
-  tip:'오얏뜨가 21:00 예약이라 저녁이 늦어요. 소호에서 쇼핑하고 숙소에서 잠깐 쉬었다가 가세요. 출발 전에 가볍게 간식을 드세요. 내일 볼드롭이 있으니 다음 날 오전은 늦잠으로 비워 두세요.',
+ {d:'12/30',w:'수',c:'#B933AD',t:'#fff',title:'옥동식 · 그랜드센트럴 · 도서관 · 소호 쇼핑 · 오얏뜨',
+  tip:'옥동식은 선착순이라 오픈 전에 가서 줄 서요. 줄이 길면 그랜드센트럴(12/27에 이미 봄)을 건너뛰세요. 오얏뜨가 21:00 예약이라 저녁이 늦어요. 소호에서 쇼핑하고 숙소에서 잠깐 쉬었다가 가세요. 출발 전에 가볍게 간식을 드세요. 내일 볼드롭이 있으니 다음 날 오전은 늦잠으로 비워 두세요.',
   s:[
    P({...HOTEL,t:'10:15'}),
-   P({t:'10:45',n:'그랜드센트럴 터미널',k:'pin',q:'Grand Central Terminal',w:'Grand_Central_Terminal',ll:[40.7527,-73.9772],memo:'메인 홀 천장 별자리 · 지하 푸드코트',how:{m:'walk',x:'도보 15분'}}),
-   P({t:'11:15',n:'뉴욕공공도서관',k:'museum',q:'New York Public Library Stephen A. Schwarzman Building',w:'Stephen_A._Schwarzman_Building',ll:[40.7532,-73.9822],memo:'로즈 열람실',how:{m:'walk',x:'도보 6분'}}),
-   P({t:'12:15',n:'할랄가이즈',k:'food',q:'The Halal Guys 53rd and 6th',w:'The_Halal_Guys',ll:[40.7618,-73.9790],memo:'치킨 오버 라이스',how:{m:'walk',x:'6번가 따라 도보 12분'}}),
-   P({t:'13:30',n:'소호 쇼핑 · 슈프림',k:'shop',q:'Supreme 190 Bowery New York',ll:[40.7215,-73.9935],memo:'스투시(50 Prince) → 매드해피(멀베리) → 슈프림(190 Bowery) 순서 추천 · 연말 영업시간 미리 확인 · 17:30쯤 마무리',how:{m:'subway',x:'49 St역 N·R·W선 → Prince St역 · 약 20분'}}),
+   P({t:'10:40',n:'옥동식 (돼지곰탕)',k:'food',q:'Okdongsik 13 E 30th St New York',ll:[40.7456,-73.9862],must:true,memo:'곰탕은 예약 없이 선착순 · 10석 남짓이라 11:00 오픈 20분 전 도착 · 돼지곰탕 + 김치만두 · 연말 영업 확인 929-237-8164',how:{m:'subway',x:'49 St역 R·W선 → 28 St역, 도보 5분 · 약 20분'}}),
+   P({t:'12:00',n:'그랜드센트럴 터미널',k:'pin',q:'Grand Central Terminal',w:'Grand_Central_Terminal',ll:[40.7527,-73.9772],memo:'메인 홀 천장 별자리 · 시간 없으면 생략',how:{m:'walk',x:'도보 약 18분'}}),
+   P({t:'12:30',n:'뉴욕공공도서관',k:'museum',q:'New York Public Library Stephen A. Schwarzman Building',w:'Stephen_A._Schwarzman_Building',ll:[40.7532,-73.9822],memo:'로즈 열람실 · 13:05 출발',how:{m:'walk',x:'도보 6분'}}),
+   P({t:'13:30',n:'소호 쇼핑 · 슈프림',k:'shop',q:'Supreme 190 Bowery New York',ll:[40.7215,-73.9935],memo:'스투시(50 Prince) → 매드해피(멀베리) → 슈프림(190 Bowery) 순서 추천 · 연말 영업시간 미리 확인 · 17:30쯤 마무리',how:{m:'subway',x:'42 St-Bryant Pk역 F선 → Broadway-Lafayette St역 · 약 20분'}}),
    P({...HOTEL,t:'18:00',memo:'쇼핑백 두고 휴식 · 20:40 출발',how:{m:'taxi',x:'택시·우버 약 25분'}}),
    P({t:'21:00',n:'오얏뜨 (Oyatte)',k:'food',q:'Oyatte 125 E 39th St New York',ll:[40.7496,-73.9776],must:true,rsv:true,memo:'✅ 21:00 예약 (1인). 이하성 셰프 테이스팅 코스 + 와인 페어링. 예약금 결제 완료',how:{m:'taxi',x:'택시 약 15분'}}),
    P({...HOTEL,t:'23:30',memo:'귀가',how:{m:'taxi',x:'택시 약 15분'}})
