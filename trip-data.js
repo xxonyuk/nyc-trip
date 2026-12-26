@@ -50,7 +50,7 @@ const DAYS=[
    P({...HOTEL,t:'19:45',memo:'귀가',how:{m:'subway',x:'1선 66 St역 → 50 St역 · 약 15분'}})
  ]},
  {d:'12/28',w:'월',c:'#FCCC0A',t:'#13203A',title:'메트 · 마리.네 핸드롤 · 로켓츠 · 엣지 · 브라이언트파크 · 수트르',
-  tip:'로켓츠(14:00) · 엣지(16:00 노을) · 점심 마리.네(12:30) · 저녁 수트르(20:00)는 시간 지정이라 미리 예약하세요. 메트는 2시간이라 하이라이트만 봐요.',
+  tip:'로켓츠(14:00) · 엣지(16:00 노을) · 점심 마리.네(12:30)는 시간 지정이라 미리 예약하세요. 저녁 수트르(20:00)는 예약 완료. 메트는 2시간이라 하이라이트만 봐요.',
   s:[
    P({...HOTEL,t:'09:30'}),
    P({t:'10:00',n:'메트로폴리탄 미술관',k:'museum',q:'The Metropolitan Museum of Art',w:'Metropolitan_Museum_of_Art',ll:[40.7794,-73.9632],must:true,memo:'개관 시간에 맞춰 입장. 2시간이라 하이라이트만 (이집트 덴두르 신전 · 유럽 회화) · 12:00 출발',how:{m:'taxi',x:'택시 약 15분'}}),
@@ -58,7 +58,7 @@ const DAYS=[
    P({t:'14:00',n:'로켓츠 크리스마스 스펙태큘러',book:'rockettes.com · 12/28 14:00 회차',k:'star',q:'Radio City Music Hall',w:'Radio_City_Music_Hall',ll:[40.7600,-73.9800],must:true,memo:'라디오시티 뮤직홀 · 연말 시즌에만 하는 공연 · 약 90분',how:{m:'walk',x:'6번가 따라 도보 약 12분'}}),
    P({t:'16:00',n:'엣지 전망대 노을',book:'edgenyc.com · 12/28 16:00 전후 회차',k:'view',q:'Edge NYC Hudson Yards',w:'30_Hudson_Yards',ll:[40.7537,-74.0011],must:true,memo:'공연 끝나면(15:30쯤) 바로 택시. 일몰 16:35 → 해 지고 불 켜진 야경까지 보고 17:30 출발',how:{m:'taxi',x:'택시·우버 약 15~20분'}}),
    P({t:'18:00',n:'브라이언트파크 윈터빌리지',k:'shop',q:'Bryant Park Winter Village',w:'Bryant_Park',ll:[40.7536,-73.9832],memo:'크리스마스 마켓 · 아이스링크 구경 · 19:30 출발',how:{m:'subway',x:'7선 34 St-Hudson Yards역 → 5 Av역 · 약 15분'}}),
-   P({t:'20:00',n:'수트르 (Soothr · 태국 국수)',book:'opentable.com/r/soothr-new-york · 12/28 8:00 PM · 1인 (12/26 기준 자리 있음)',k:'food',q:'Soothr 204 E 13th St New York',ll:[40.7323,-73.9873],must:true,memo:'비빔 게살국수(ba mii pu) · 치킨 카오소이 추천 · 월요일은 22시까지 · 212-844-9789',how:{m:'subway',x:'Times Sq-42 St역 N·Q·R·W선 → 14 St-Union Sq역, 도보 7분 · 약 25분'}}),
+   P({t:'20:00',n:'수트르 (Soothr · 태국 국수)',book:'opentable.com/r/soothr-new-york · 12/28 8:00 PM · 1인',k:'food',q:'Soothr 204 E 13th St New York',ll:[40.7323,-73.9873],must:true,rsv:true,memo:'✅ 20:00 예약 (1인) · 비빔 게살국수(ba mii pu) · 치킨 카오소이 추천 · 월요일은 22시까지 · 212-844-9789',how:{m:'subway',x:'Times Sq-42 St역 N·Q·R·W선 → 14 St-Union Sq역, 도보 7분 · 약 25분'}}),
    P({...HOTEL,t:'21:45',memo:'귀가 · 휴식',how:{m:'subway',x:'14 St-Union Sq역 N·R·W선 → 49 St역 · 약 25분'}})
  ]},
  {d:'12/29',w:'화',c:'#00933C',t:'#fff',title:'다운타운 · 자유의여신상 · 브루클린 브릿지 · 덤보 · 페리 · 피터루거',
