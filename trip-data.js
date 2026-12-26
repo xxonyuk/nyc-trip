@@ -49,16 +49,17 @@ const DAYS=[
    P({t:'18:45',n:'치폴레',k:'food',q:'Chipotle near Lincoln Center New York',w:'Chipotle_Mexican_Grill',ll:[40.7735,-73.9820],memo:'부리또 볼',how:{m:'walk',x:'도보 3분'}}),
    P({...HOTEL,t:'19:45',memo:'귀가',how:{m:'subway',x:'1선 66 St역 → 50 St역 · 약 15분'}})
  ]},
- {d:'12/28',w:'월',c:'#FCCC0A',t:'#13203A',title:'메트 · 로켓츠 · 엣지 · 마리.네 핸드롤 · 브라이언트파크',
-  tip:'로켓츠(14:00) · 엣지(16:00 노을)는 시간 지정이라 미리 예약하세요. 엣지에서 노을과 야경까지 보고 마리.네 핸드롤로 저녁. 엠파이어는 1/1 아침, MoMA는 12/26으로 옮겼어요.',
+ {d:'12/28',w:'월',c:'#FCCC0A',t:'#13203A',title:'메트 · 마리.네 핸드롤 · 로켓츠 · 엣지 · 브라이언트파크 · 수트르',
+  tip:'로켓츠(14:00) · 엣지(16:00 노을) · 점심 마리.네(12:30) · 저녁 수트르(20:00)는 시간 지정이라 미리 예약하세요. 메트는 2시간이라 하이라이트만 봐요.',
   s:[
    P({...HOTEL,t:'09:30'}),
-   P({t:'10:00',n:'메트로폴리탄 미술관',k:'museum',q:'The Metropolitan Museum of Art',w:'Metropolitan_Museum_of_Art',ll:[40.7794,-73.9632],must:true,memo:'개관 시간에 맞춰 입장. 하이라이트 위주로, 안에서 점심 · 13:30 출발',how:{m:'taxi',x:'택시 약 15분'}}),
-   P({t:'14:00',n:'로켓츠 크리스마스 스펙태큘러',book:'rockettes.com · 12/28 14:00 회차',k:'star',q:'Radio City Music Hall',w:'Radio_City_Music_Hall',ll:[40.7600,-73.9800],must:true,memo:'라디오시티 뮤직홀 · 연말 시즌에만 하는 공연 · 약 90분',how:{m:'taxi',x:'택시 약 15분'}}),
+   P({t:'10:00',n:'메트로폴리탄 미술관',k:'museum',q:'The Metropolitan Museum of Art',w:'Metropolitan_Museum_of_Art',ll:[40.7794,-73.9632],must:true,memo:'개관 시간에 맞춰 입장. 2시간이라 하이라이트만 (이집트 덴두르 신전 · 유럽 회화) · 12:00 출발',how:{m:'taxi',x:'택시 약 15분'}}),
+   P({t:'12:30',n:'마리.네 핸드롤 (Mari.ne Handroll)',book:'Resy · Mari.Ne Handroll · 12/28 12:30 PM · 1인 (12/26 기준 자리 있음)',k:'food',q:'Mari.ne Handroll 135 W 41st St New York',ll:[40.7549,-73.9857],must:true,memo:'점심 · 미쉐린 셰프 심성철의 핸드롤 바 · 가리비·연어 핸드롤, 만두 추천 · 카운터석 · 13:30 출발',how:{m:'taxi',x:'택시 약 20분'}}),
+   P({t:'14:00',n:'로켓츠 크리스마스 스펙태큘러',book:'rockettes.com · 12/28 14:00 회차',k:'star',q:'Radio City Music Hall',w:'Radio_City_Music_Hall',ll:[40.7600,-73.9800],must:true,memo:'라디오시티 뮤직홀 · 연말 시즌에만 하는 공연 · 약 90분',how:{m:'walk',x:'6번가 따라 도보 약 12분'}}),
    P({t:'16:00',n:'엣지 전망대 노을',book:'edgenyc.com · 12/28 16:00 전후 회차',k:'view',q:'Edge NYC Hudson Yards',w:'30_Hudson_Yards',ll:[40.7537,-74.0011],must:true,memo:'공연 끝나면(15:30쯤) 바로 택시. 일몰 16:35 → 해 지고 불 켜진 야경까지 보고 17:30 출발',how:{m:'taxi',x:'택시·우버 약 15~20분'}}),
-   P({t:'18:00',n:'마리.네 핸드롤 (Mari.ne Handroll)',book:'Resy · Mari.Ne Handroll · 12/28 6:00 PM · 1인 (12/22 기준 저녁 4:00~8:30 빈자리 많음)',k:'food',q:'Mari.ne Handroll 135 W 41st St New York',ll:[40.7549,-73.9857],must:true,memo:'미쉐린 셰프 심성철의 핸드롤 바 · 1인 $69 세트 (양 많음) · 가리비·연어 핸드롤, 만두 추천 · 카운터석 · 워크인 자리도 몇 개 남겨둠',how:{m:'subway',x:'7선 34 St-Hudson Yards역 → Times Sq-42 St역, 도보 5분 · 약 20분'}}),
-   P({t:'19:15',n:'브라이언트파크 윈터빌리지',k:'shop',q:'Bryant Park Winter Village',w:'Bryant_Park',ll:[40.7536,-73.9832],memo:'식당 바로 옆 · 크리스마스 마켓 · 아이스링크 구경',how:{m:'walk',x:'도보 2분'}}),
-   P({...HOTEL,t:'20:00',memo:'귀가 · 휴식',how:{m:'walk',x:'도보 15분'}})
+   P({t:'18:00',n:'브라이언트파크 윈터빌리지',k:'shop',q:'Bryant Park Winter Village',w:'Bryant_Park',ll:[40.7536,-73.9832],memo:'크리스마스 마켓 · 아이스링크 구경 · 19:30 출발',how:{m:'subway',x:'7선 34 St-Hudson Yards역 → 5 Av역 · 약 15분'}}),
+   P({t:'20:00',n:'수트르 (Soothr · 태국 국수)',book:'opentable.com/r/soothr-new-york · 12/28 8:00 PM · 1인 (12/26 기준 자리 있음)',k:'food',q:'Soothr 204 E 13th St New York',ll:[40.7323,-73.9873],must:true,memo:'비빔 게살국수(ba mii pu) · 치킨 카오소이 추천 · 월요일은 22시까지 · 212-844-9789',how:{m:'subway',x:'Times Sq-42 St역 N·Q·R·W선 → 14 St-Union Sq역, 도보 7분 · 약 25분'}}),
+   P({...HOTEL,t:'21:45',memo:'귀가 · 휴식',how:{m:'subway',x:'14 St-Union Sq역 N·R·W선 → 49 St역 · 약 25분'}})
  ]},
  {d:'12/29',w:'화',c:'#00933C',t:'#fff',title:'다운타운 · 자유의여신상 · 브루클린 브릿지 · 덤보 · 페리 · 피터루거',
   tip:'자유의여신상 페디스털은 12:00 배로 예약했어요(신분증 지참). 크라운은 여행 기간 내내 매진이에요. 섬에서 돌아와 9/11 메모리얼·오큘러스에서 늦은 점심. 그다음 브루클린 브릿지를 걸어서 건너며 노을(16:35)을 보고, 덤보에서 NYC 페리를 타고 강 위 야경을 보며 피터루거로 가요. 엘리스섬은 시간이 안 돼서 뺐어요.',
@@ -108,18 +109,19 @@ const DAYS=[
    P({t:'18:00',n:'🚌 버스 나이트 투어',book:'앳홈트립 예매 완료 · 바우처에서 출발 시간·탑승 장소 확인 (빅버스 기준 18:00 · M&M 월드 7th Ave & W 48th St · 15분 전 도착)',rsv:true,k:'star',q:"M&M's World Times Square 1600 Broadway New York",ll:[40.7613,-73.9840],must:true,memo:'✅ 예매 완료 · 약 2시간 · 2층 오픈탑이라 엄청 추워요: 모자·장갑·핫팩 · 연말 조명 아직 켜져 있을 때',how:{m:'walk',x:'도보 5분'}}),
    P({...HOTEL,t:'20:15',memo:'귀가',how:{m:'walk',x:'도보 5분'}})
  ]},
- {d:'1/2',w:'토',c:'#6CBE45',t:'#13203A',title:'베슬 · 버질 아블로 전시 · 하이라인 · 첼시 · 카츠 델리 · 출국',
-  tip:'1/3 00:30 출발은 1/2 밤 비행기예요. 아침에 체크아웃하고 짐 맡긴 뒤, 베슬 바로 옆 더 셰드에서 버질 아블로 전시를 보고 하이라인 따라 첼시까지 걸어 내려가요. 숙소에서 잠깐 쉬고 마지막 저녁은 카츠 델리 파스트라미.',
+ {d:'1/2',w:'토',c:'#6CBE45',t:'#13203A',title:'베슬 · 버질 아블로 전시 · 하이라인 · 첼시 · 카츠 델리 · 라쿠 우동 · 출국',
+  tip:'1/3 00:30 출발은 1/2 밤 비행기예요. 아침에 체크아웃하고 짐 맡긴 뒤, 베슬 바로 옆 더 셰드에서 버질 아블로 전시를 보고 하이라인 따라 첼시까지 걸어 내려가요. 늦은 점심은 카츠 델리 파스트라미, 숙소에서 쉬고 마지막 저녁은 라쿠 우동.',
   s:[
    P({...HOTEL,t:'09:30',memo:'체크아웃 · 짐 맡기기'}),
    P({t:'10:00',n:'베슬',book:'hudsonyardsnewyork.com · 1/2 10:00 회차',k:'view',q:'Vessel Hudson Yards',w:'Vessel_(structure)',ll:[40.7538,-74.0022],must:true,memo:'개관 직후라 계단 사진이 한산해요. 입장권 온라인 예매',how:{m:'subway',x:'7선 → 34 St-Hudson Yards역 · 약 15분'}}),
    P({t:'11:00',n:'버질 아블로: The Codes (더 셰드)',book:'theshed.org/program/602-virgil-abloh-the-codes · 1/2 (토) 11:00 시간 지정 티켓 · 일반 $25 + 수수료 최대 $9 (VIP $85) · 학생은 학생증 있으면 무료 (예약은 필요)',k:'museum',q:'The Shed 545 W 30th St New York',w:'The_Shed_(Hudson_Yards)',ll:[40.7533,-74.0026],must:true,memo:'버질 아블로 회고전 · 파리 오피스 재현 · 작업 파일 보는 미디어랩 · 무료 커스터마이징 티셔츠·포스터 (줄 김) · 1/18까지, 토 11~20시 · 개관 시간 입장 추천',how:{m:'walk',x:'도보 2분'}}),
    P({t:'12:45',n:'하이라인',k:'park',q:'High Line 30th Street entrance',w:'High_Line',ll:[40.7520,-74.0030],memo:'남쪽으로 산책',how:{m:'walk',x:'도보 3분'}}),
-   P({t:'13:15',n:'첼시마켓',k:'food',q:'Chelsea Market',w:'Chelsea_Market',ll:[40.7424,-74.0061],memo:'점심 · Los Tacos No.1 추천',how:{m:'walk',x:'하이라인 따라 도보 20분'}}),
-   P({t:'14:15',n:'리틀아일랜드',k:'park',q:'Little Island New York',w:'Little_Island_at_Pier_55',ll:[40.7420,-74.0103],memo:'허드슨강 위 공원 · 무료',how:{m:'walk',x:'도보 5분'}}),
-   P({...HOTEL,t:'15:15',memo:'로비에서 휴식 · 16:30 출발',how:{m:'taxi',x:'택시·우버 약 15분'}}),
-   P({t:'17:00',n:'카츠 델리 (마지막 저녁)',k:'food',q:"Katz's Delicatessen 205 E Houston St New York",w:"Katz's_Delicatessen",ll:[40.7223,-73.9874],must:true,memo:'파스트라미 온 라이 · 예약 없이 줄 서기 (연휴 주말이라 30분~1시간 대기 가능) · 입구에서 받은 종이 티켓 잃어버리면 벌금 · 카운터 주문 시 커터에게 팁 $2~5 · 샌드위치 양 많음',how:{m:'subway',x:'F선 47-50 Sts-Rockefeller Ctr → 2 Av역 · 약 20분'}}),
-   P({...HOTEL,t:'19:30',memo:'짐 찾기 · 20:30 출발',how:{m:'subway',x:'F선 2 Av → 47-50 Sts-Rockefeller Ctr · 약 25분'}}),
+   P({t:'13:15',n:'첼시마켓',k:'food',q:'Chelsea Market',w:'Chelsea_Market',ll:[40.7424,-74.0061],memo:'구경만 · 14:45 카츠에서 점심이라 배고프면 간식 정도',how:{m:'walk',x:'하이라인 따라 도보 20분'}}),
+   P({t:'13:50',n:'리틀아일랜드',k:'park',q:'Little Island New York',w:'Little_Island_at_Pier_55',ll:[40.7420,-74.0103],memo:'허드슨강 위 공원 · 무료 · 14:20 출발',how:{m:'walk',x:'도보 5분'}}),
+   P({t:'14:45',n:'카츠 델리 (늦은 점심)',k:'food',q:"Katz's Delicatessen 205 E Houston St New York",w:"Katz's_Delicatessen",ll:[40.7223,-73.9874],must:true,memo:'파스트라미 온 라이 · 예약 없이 줄 서기 · 입구에서 받은 종이 티켓 잃어버리면 벌금 · 커터에게 팁 $2~5 · 양이 많으니 남으면 포장 · 15:50 출발',how:{m:'taxi',x:'택시·우버 약 20분'}}),
+   P({...HOTEL,t:'16:15',memo:'로비에서 휴식 · 17:45 출발',how:{m:'subway',x:'F선 2 Av → 47-50 Sts-Rockefeller Ctr · 약 25분'}}),
+   P({t:'18:00',n:'라쿠 우동 (마지막 저녁)',k:'food',q:'Raku 776 9th Ave New York',ll:[40.7644,-73.9880],must:true,memo:'나베야키 우동이 대표 · 카레우동 · 토요일 11:30~21:30 · 연휴 영업은 구글맵에서 확인',how:{m:'walk',x:'도보 약 10분'}}),
+   P({...HOTEL,t:'19:30',memo:'짐 찾기 · 20:30 출발',how:{m:'walk',x:'도보 약 10분'}}),
    P({t:'21:30',n:'JFK 공항',k:'plane',q:'JFK Airport',w:'John_F._Kennedy_International_Airport',ll:[40.6413,-73.7781],nomap:true,memo:'00:30 출발 · 3시간 전 도착 목표',how:{m:'taxi',x:'택시·우버 약 1시간'}})
  ]}
 ];
